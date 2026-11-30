@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-11-29T12:10:58.861329Z",
+    "fetchedAt": "2026-11-30T00:13:10.067029Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -413,14 +413,10 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 2,
-      "price": 3684.27,
-      "change": 119.67,
-      "changePct": 3.36,
+      "price": 3714.01,
+      "change": 45.51,
+      "changePct": 1.24,
       "history": [
-        {
-          "date": "2026-10-19",
-          "close": 4160.2
-        },
         {
           "date": "2026-10-20",
           "close": 4142.6
@@ -536,6 +532,10 @@
         {
           "date": "2026-11-27",
           "close": 3681.1
+        },
+        {
+          "date": "2026-11-30",
+          "close": 3710.2
         }
       ],
       "ok": true
@@ -546,14 +546,10 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 3,
-      "price": 44.064,
-      "change": 3.526,
-      "changePct": 8.7,
+      "price": 44.557,
+      "change": 0.855,
+      "changePct": 1.96,
       "history": [
-        {
-          "date": "2026-10-19",
-          "close": 57.23
-        },
         {
           "date": "2026-10-20",
           "close": 58.14
@@ -669,6 +665,10 @@
         {
           "date": "2026-11-27",
           "close": 43.98
+        },
+        {
+          "date": "2026-11-30",
+          "close": 44.495
         }
       ],
       "ok": true
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 104.04,
+      "price": 104.09,
       "change": null,
-      "changePct": 0.24,
+      "changePct": 0.06,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
