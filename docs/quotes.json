@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-07T00:11:18.243890Z",
+    "fetchedAt": "2026-12-07T12:28:25.838715Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -413,9 +413,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 2,
-      "price": 3843.37,
-      "change": 60.07,
-      "changePct": 1.59,
+      "price": 3782.59,
+      "change": -0.71,
+      "changePct": -0.02,
       "history": [
         {
           "date": "2026-10-27",
@@ -535,7 +535,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 3837.7
+          "close": 3782.6
         }
       ],
       "ok": true
@@ -546,9 +546,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 3,
-      "price": 47.317,
-      "change": 1.194,
-      "changePct": 2.59,
+      "price": 45.268,
+      "change": -0.855,
+      "changePct": -1.85,
       "history": [
         {
           "date": "2026-10-27",
@@ -668,7 +668,7 @@
         },
         {
           "date": "2026-12-07",
-          "close": 47.06
+          "close": 45.365
         }
       ],
       "ok": true
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 104.97,
+      "price": 104.62,
       "change": null,
-      "changePct": 0.02,
+      "changePct": -0.31,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
@@ -733,14 +733,10 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 3618.689,
-      "change": -45.3324,
-      "changePct": -1.24,
+      "price": 3600.6209,
+      "change": -18.0681,
+      "changePct": -0.5,
       "history": [
-        {
-          "date": "2026-10-26",
-          "close": 3697.52
-        },
         {
           "date": "2026-10-27",
           "close": 3648.3
@@ -856,6 +852,10 @@
         {
           "date": "2026-12-04",
           "close": 3618.69
+        },
+        {
+          "date": "2026-12-07",
+          "close": 3600.62
         }
       ],
       "ok": true
@@ -866,14 +866,10 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 2354.09,
-      "change": -110.418,
-      "changePct": -4.48,
+      "price": 2301.07,
+      "change": -53.015,
+      "changePct": -2.25,
       "history": [
-        {
-          "date": "2026-10-26",
-          "close": 2638.23
-        },
         {
           "date": "2026-10-27",
           "close": 2548.15
@@ -989,6 +985,10 @@
         {
           "date": "2026-12-04",
           "close": 2354.09
+        },
+        {
+          "date": "2026-12-07",
+          "close": 2301.07
         }
       ],
       "ok": true
