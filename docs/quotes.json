@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-11T12:50:41.579623Z",
+    "fetchedAt": "2026-12-12T00:23:39.656926Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -152,10 +152,6 @@
       "changePct": 0.44,
       "history": [
         {
-          "date": "2026-10-29",
-          "close": 29402.51
-        },
-        {
           "date": "2026-10-30",
           "close": 28384.85
         },
@@ -270,6 +266,10 @@
         {
           "date": "2026-12-10",
           "close": 25980.12
+        },
+        {
+          "date": "2026-12-11",
+          "close": 26312.85
         }
       ],
       "ok": true
@@ -413,9 +413,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 2,
-      "price": 3747.08,
-      "change": 1.28,
-      "changePct": 0.03,
+      "price": 3754.467,
+      "change": 8.667,
+      "changePct": 0.23,
       "history": [
         {
           "date": "2026-11-02",
@@ -535,7 +535,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 3749.1
+          "close": 3753.1
         }
       ],
       "ok": true
@@ -546,9 +546,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 3,
-      "price": 44.126,
-      "change": -0.197,
-      "changePct": -0.44,
+      "price": 43.944,
+      "change": -0.379,
+      "changePct": -0.86,
       "history": [
         {
           "date": "2026-11-02",
@@ -668,7 +668,7 @@
         },
         {
           "date": "2026-12-11",
-          "close": 44.17
+          "close": 43.875
         }
       ],
       "ok": true
@@ -707,9 +707,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 369.24,
+      "price": 361.87,
       "change": null,
-      "changePct": -0.38,
+      "changePct": -2.0,
       "history": [],
       "ok": true,
       "secid": "100.CRB"
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 105.15,
+      "price": 105.49,
       "change": null,
-      "changePct": -0.5,
+      "changePct": -0.18,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
