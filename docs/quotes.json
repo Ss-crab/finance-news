@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-16T12:04:45.344353Z",
+    "fetchedAt": "2026-12-16T23:56:57.272861Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -18,10 +18,6 @@
       "change": 38.98,
       "changePct": 0.59,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 7568.92
-        },
         {
           "date": "2026-11-04",
           "close": 7688.62
@@ -137,6 +133,10 @@
         {
           "date": "2026-12-15",
           "close": 6893.46
+        },
+        {
+          "date": "2026-12-16",
+          "close": 6974.08
         }
       ],
       "ok": true
@@ -413,14 +413,10 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 2,
-      "price": 3674.726,
-      "change": -63.374,
-      "changePct": -1.7,
+      "price": 3678.44,
+      "change": 39.64,
+      "changePct": 1.09,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 4097.8
-        },
         {
           "date": "2026-11-06",
           "close": 4079.6
@@ -535,7 +531,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 3677.5
+          "close": 3676.2
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3680.2
         }
       ],
       "ok": true
@@ -546,14 +546,10 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 3,
-      "price": 42.174,
-      "change": -1.16,
-      "changePct": -2.68,
+      "price": 42.693,
+      "change": 0.925,
+      "changePct": 2.21,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 51.82
-        },
         {
           "date": "2026-11-06",
           "close": 51.96
@@ -668,7 +664,11 @@
         },
         {
           "date": "2026-12-16",
-          "close": 42.25
+          "close": 42.54
+        },
+        {
+          "date": "2026-12-17",
+          "close": 42.72
         }
       ],
       "ok": true
@@ -707,9 +707,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 357.0,
+      "price": 358.07,
       "change": null,
-      "changePct": -0.65,
+      "changePct": 0.3,
       "history": [],
       "ok": true,
       "secid": "100.CRB"
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 106.33,
+      "price": 106.55,
       "change": null,
-      "changePct": 0.48,
+      "changePct": -0.04,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
