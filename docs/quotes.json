@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-16T23:56:57.272861Z",
+    "fetchedAt": "2026-12-17T11:59:28.298432Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -152,10 +152,6 @@
       "changePct": 0.44,
       "history": [
         {
-          "date": "2026-11-03",
-          "close": 28180.26
-        },
-        {
           "date": "2026-11-04",
           "close": 28437.17
         },
@@ -270,6 +266,10 @@
         {
           "date": "2026-12-15",
           "close": 25728.48
+        },
+        {
+          "date": "2026-12-16",
+          "close": 26252.68
         }
       ],
       "ok": true
@@ -284,10 +284,6 @@
       "change": 299.97,
       "changePct": 0.65,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 51786.72
-        },
         {
           "date": "2026-11-04",
           "close": 53356.12
@@ -403,6 +399,10 @@
         {
           "date": "2026-12-15",
           "close": 47713.51
+        },
+        {
+          "date": "2026-12-16",
+          "close": 47916.42
         }
       ],
       "ok": true
@@ -413,9 +413,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 2,
-      "price": 3678.44,
-      "change": 39.64,
-      "changePct": 1.09,
+      "price": 3697.573,
+      "change": 58.773,
+      "changePct": 1.62,
       "history": [
         {
           "date": "2026-11-06",
@@ -535,7 +535,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 3680.2
+          "close": 3699.5
         }
       ],
       "ok": true
@@ -546,9 +546,9 @@
       "unit": "$",
       "kind": "metal",
       "decimals": 3,
-      "price": 42.693,
-      "change": 0.925,
-      "changePct": 2.21,
+      "price": 43.408,
+      "change": 1.64,
+      "changePct": 3.93,
       "history": [
         {
           "date": "2026-11-06",
@@ -668,7 +668,7 @@
         },
         {
           "date": "2026-12-17",
-          "close": 42.72
+          "close": 43.41
         }
       ],
       "ok": true
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 106.55,
+      "price": 106.27,
       "change": null,
-      "changePct": -0.04,
+      "changePct": -0.3,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
@@ -733,14 +733,10 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 3622.139,
-      "change": -5.4253,
-      "changePct": -0.15,
+      "price": 3616.0424,
+      "change": -6.0966,
+      "changePct": -0.17,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 3689.91
-        },
         {
           "date": "2026-11-06",
           "close": 3649.18
@@ -856,6 +852,10 @@
         {
           "date": "2026-12-16",
           "close": 3622.14
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3616.04
         }
       ],
       "ok": true
@@ -866,14 +866,10 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 2359.21,
-      "change": 30.054,
-      "changePct": 1.29,
+      "price": 2366.47,
+      "change": 7.259,
+      "changePct": 0.31,
       "history": [
-        {
-          "date": "2026-11-05",
-          "close": 2566.8
-        },
         {
           "date": "2026-11-06",
           "close": 2465.23
@@ -989,6 +985,10 @@
         {
           "date": "2026-12-16",
           "close": 2359.21
+        },
+        {
+          "date": "2026-12-17",
+          "close": 2366.47
         }
       ],
       "ok": true
