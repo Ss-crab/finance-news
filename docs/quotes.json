@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-18T23:54:05.441711Z",
+    "fetchedAt": "2026-12-19T11:53:37.976121Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -285,10 +285,6 @@
       "changePct": 0.65,
       "history": [
         {
-          "date": "2026-11-05",
-          "close": 51523.06
-        },
-        {
           "date": "2026-11-06",
           "close": 51285.73
         },
@@ -403,6 +399,10 @@
         {
           "date": "2026-12-17",
           "close": 48973.79
+        },
+        {
+          "date": "2026-12-18",
+          "close": 49574.63
         }
       ],
       "ok": true
@@ -707,12 +707,11 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 365.94,
+      "price": null,
       "change": null,
-      "changePct": 0.11,
+      "changePct": null,
       "history": [],
-      "ok": true,
-      "secid": "100.CRB"
+      "ok": false
     },
     {
       "key": "dxy",
@@ -720,12 +719,11 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 106.44,
+      "price": null,
       "change": null,
-      "changePct": 0.35,
+      "changePct": null,
       "history": [],
-      "ok": true,
-      "secid": "100.UDI"
+      "ok": false
     },
     {
       "key": "shcomposite",
