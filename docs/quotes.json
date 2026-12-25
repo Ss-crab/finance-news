@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-25T03:16:29.160709Z",
+    "fetchedAt": "2026-12-25T17:52:31.681688Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -733,9 +733,9 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 3575.3432,
-      "change": -8.3809,
-      "changePct": -0.23,
+      "price": 3557.7365,
+      "change": -25.9876,
+      "changePct": -0.73,
       "history": [
         {
           "date": "2026-11-16",
@@ -855,7 +855,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 3574.7
+          "close": 3557.74
         }
       ],
       "ok": true
@@ -866,9 +866,9 @@
       "unit": "",
       "kind": "cn_index",
       "decimals": 2,
-      "price": 2215.5,
-      "change": -22.542,
-      "changePct": -1.01,
+      "price": 2189.33,
+      "change": -48.709,
+      "changePct": -2.18,
       "history": [
         {
           "date": "2026-11-16",
@@ -988,7 +988,7 @@
         },
         {
           "date": "2026-12-25",
-          "close": 2214.21
+          "close": 2189.33
         }
       ],
       "ok": true
