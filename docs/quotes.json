@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-25T17:52:31.681688Z",
+    "fetchedAt": "2026-12-26T03:13:43.740157Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -720,9 +720,9 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 106.15,
+      "price": 105.96,
       "change": null,
-      "changePct": 0.02,
+      "changePct": -0.16,
       "history": [],
       "ok": true,
       "secid": "100.UDI"
