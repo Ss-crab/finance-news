@@ -1,57 +1,57 @@
 {
   "meta": {
-    "fetchedAt": "2026-12-26T16:54:34.581843Z",
-    "windowStart": "2026-12-25T16:54:34.581843Z",
-    "windowEnd": "2026-12-26T16:54:34.581843Z",
+    "fetchedAt": "2026-12-27T02:41:47.648552Z",
+    "windowStart": "2026-12-26T02:41:47.648552Z",
+    "windowEnd": "2026-12-27T02:41:47.648552Z",
     "windowHours": 24,
     "sourcesOk": [
       {
+        "source": "Federal Reserve",
+        "count": 0
+      },
+      {
         "source": "MarketWatch",
+        "count": 10
+      },
+      {
+        "source": "GoogleNews-美股宏观",
         "count": 9
       },
       {
-        "source": "Federal Reserve",
+        "source": "GoogleNews-加密商品外汇",
+        "count": 30
+      },
+      {
+        "source": "GoogleNews-A股",
+        "count": 3
+      },
+      {
+        "source": "GoogleNews-A股",
         "count": 0
+      },
+      {
+        "source": "GoogleNews-港股",
+        "count": 4
+      },
+      {
+        "source": "GoogleNews-美股宏观",
+        "count": 14
       },
       {
         "source": "CNBC",
         "count": 0
       },
       {
-        "source": "Yahoo Finance",
-        "count": 19
-      },
-      {
-        "source": "GoogleNews-加密商品外汇",
-        "count": 31
-      },
-      {
-        "source": "GoogleNews-美股宏观",
-        "count": 11
-      },
-      {
-        "source": "GoogleNews-A股",
+        "source": "GoogleNews-债券",
         "count": 5
       },
       {
-        "source": "GoogleNews-A股",
-        "count": 0
-      },
-      {
-        "source": "GoogleNews-债券",
-        "count": 8
-      },
-      {
-        "source": "GoogleNews-港股",
-        "count": 12
-      },
-      {
-        "source": "GoogleNews-美股宏观",
-        "count": 19
-      },
-      {
         "source": "GoogleNews-加密商品外汇",
-        "count": 55
+        "count": 26
+      },
+      {
+        "source": "Yahoo Finance",
+        "count": 20
       },
       {
         "source": "东方财富7x24",
@@ -59,54 +59,14 @@
       }
     ],
     "sourcesFailed": [],
-    "totalRaw": 269
+    "totalRaw": 221
   },
   "items": [
     {
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-      "publishedAt": "2026-12-26T15:42:00Z",
-      "source": "MarketWatch",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "publishedAt": "2026-12-26T15:10:00Z",
-      "source": "MarketWatch",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-      "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-      "publishedAt": "2026-12-26T14:04:00Z",
-      "source": "MarketWatch",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-      "publishedAt": "2026-12-26T13:01:00Z",
-      "source": "MarketWatch",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-      "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-      "summary": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-      "publishedAt": "2026-12-26T12:35:00Z",
-      "source": "MarketWatch",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "publishedAt": "2026-12-25T20:30:00Z",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "publishedAt": "2026-12-26T19:58:00Z",
       "source": "MarketWatch",
       "marketHint": "美股宏观"
     },
@@ -114,7 +74,39 @@
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
       "summary": "“Her employer does not offer any retirement plan.”",
-      "publishedAt": "2026-12-25T20:12:00Z",
+      "publishedAt": "2026-12-26T19:30:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "summary": "“I cannot get my head around spending.”",
+      "publishedAt": "2026-12-26T19:15:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "publishedAt": "2026-12-26T18:45:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "publishedAt": "2026-12-26T18:38:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "publishedAt": "2026-12-26T18:30:00Z",
       "source": "MarketWatch",
       "marketHint": "美股宏观"
     },
@@ -122,200 +114,120 @@
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
       "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "publishedAt": "2026-12-25T19:15:00Z",
+      "publishedAt": "2026-12-26T18:15:00Z",
       "source": "MarketWatch",
       "marketHint": "美股宏观"
     },
     {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "publishedAt": "2026-12-25T18:33:00Z",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "publishedAt": "2026-12-26T18:12:00Z",
       "source": "MarketWatch",
       "marketHint": "美股宏观"
     },
     {
-      "title": "The Safe Deposit Box, the Home Safe or the Depository: Where Retirees Keep Gold and What Each Risks",
-      "link": "https://247wallst.com/personal-finance/2026/12/26/the-safe-deposit-box-the-home-safe-or-the-depository-where-retirees-keep-gold-and-what-each-risks/?.tsrc=rss",
-      "summary": "Your gold sits behind a vault door, under a bolted floor, or in a commercial warehouse, but a loss may still land on you. Before you trust any of the three, check what the fine print actually covers.",
-      "publishedAt": "2026-12-26T15:00:54Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "publishedAt": "2026-12-26T18:00:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Global Dividends Are Paying Off for This Top Janus Henderson Fund",
-      "link": "https://www.kiplinger.com/investing/mutual-funds/global-dividends-are-paying-off-for-this-top-janus-henderson-fund?.tsrc=rss",
-      "summary": "A focus on high-quality foreign dividend stocks has helped Janus Henderson Global Equity Income, one of our favorite mutual funds, outperform.",
-      "publishedAt": "2026-12-26T14:30:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "publishedAt": "2026-12-26T17:56:00Z",
+      "source": "MarketWatch",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens",
-      "link": "http://www.intellinews.com/gulf-war-lifts-russia-china-trade-33-4-to-271-8bn-in-11m26-as-moscows-reliance-on-beijing-deepens/?.tsrc=rss",
-      "summary": "Russia's trade with China rose 33. 4% y/y to $271.",
-      "publishedAt": "2026-12-26T13:51:23Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
+      "summary": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. The Motley Fool",
+      "publishedAt": "2026-12-26T09:12:02Z",
+      "source": "The Motley Fool",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Iran can cover state payroll without oil, but broader spending gap points to money printing - FDD",
-      "link": "http://www.intellinews.com/iran-can-cover-state-payroll-without-oil-but-broader-spending-gap-points-to-money-printing-fdd/?.tsrc=rss",
-      "summary": "IntelliNews summary: Salaries and pensions cost IRR2,340 trillion ($808mn) a month, 45% of the general budget; taxes and customs still cover them. After payroll and debt, revenues and bond sales cover only 28% of planned spending elsewhere.",
-      "publishedAt": "2026-12-26T13:06:37Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Idaho State Journal",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNblJObkthWEd6SzRhaEdfVXNWVzAyaVdFYnZNaTd3el9XbHUxYXl3ZEdnNHRnb3N4aWhIeHZzdEpzREtVMXc2TnV3eHZMTUdjc0NqVFpLVzFiTmgxNzNLcTY4RlE0VHVFTFlBeVhrb0ZpTEloNTYtR19ISGdITUhuaVEyR0JIWjc2UHJGaGhGcktQNVJXS0JpVTdkaFAxX2JCcXdqUUpycVl3cG8yYjNfdFpUM3BQeUI3UEk2MWlwYV9NTDJOdmRLT3ItanVlTmV4YWo2TGdQM2hlaXVkUjhWNVl6R2NKcDFVdG9TdTdsM3JaNlRsTjMzZzJKaEdzZnNYZUtVMFdoZE16LXJTU0hOTnZuYnRSRlRvTk5EMTBIRQ?oc=5",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight Idaho State Journal",
+      "publishedAt": "2026-12-26T09:00:08Z",
+      "source": "Idaho State Journal",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Turkey and Iraq agree oil-backed financing for $17bn Development Road",
-      "link": "http://www.intellinews.com/turkey-and-iraq-agree-oil-backed-financing-for-17bn-development-road/?.tsrc=rss",
-      "summary": "IntelliNews summary: A preliminary memorandum will route Iraqi crude revenue through accounts at a Turkish state-owned bank to pay contractorsThe oil volume and other terms are unpublished, and both parliaments still have to approve the memorandumThe corridor starts at Grand Faw Port inside the Gulf, so container ships from Asia will still have to pass through Hormuz____________________ Turkey and",
-      "publishedAt": "2026-12-26T13:06:34Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - The Boston Globe",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDZ2NDlOV2FtWk1TZUtqU0lRMjE5NkI5a1hKQjV0dzI4OVgzbGlhM2JmLVYyLVRENVlabHhtVF9hbUJxN3lGeHVrYmxoRUpzSXloaTJwaFNMdU9GWE15UF9kWXRqRUYyY20tdE5lMllvTmVzZk5FS01fYnpkYTllSU5Sa09Ta3k5N0loWjBfZXBiZVd0SlowbGtldnk1RjlBTk5DOWtB?oc=5",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight The Boston Globe",
+      "publishedAt": "2026-12-26T04:34:00Z",
+      "source": "The Boston Globe",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "What’s driving oil markets and why you should care: FP Video explains",
-      "link": "https://financialpost.com/news/oil-markets-gas-prices-fp-video-explains/?.tsrc=rss",
-      "summary": "Plus, how Canada's economy will fare in the new year",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1Bsa3NpZ0dDX01JMk1vUG5DbjhYQlcxNlpxNFZhWG51ejYyckdGTkV5WHlXUVp4MkM3bGhtV0pxdzlzUkZoQk9DZExsN3hraE9VNzJLWThGV19tREFfYktIam81ZFhQUzVTS1MzTWRSdlVfdGE2WHBZVFFaaU1FVUxEU3FfaW83YTlXWXZxR1hudFZwelVudnFqQlFCd1ZwMWR4MDZETjlOODhkS0dsNGhMd2p4dnh6Z0cwSkpEOFIzRDZVTlNTdFZsbUxMdEFlcUNMMDZQdWYxSTFBb19QTjZNUWdaVmtpZ2gyaG1EUGstQ0VObURkWXJYa0NTdXNHNGY5SDJoWQ?oc=5",
+      "summary": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy The Globe and Mail",
+      "publishedAt": "2026-12-26T10:08:34Z",
+      "source": "The Globe and Mail",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Gold Recycling Market Size to Reach USD 1.94 Billion by 2033, Growing at 5.5% CAGR as Gold Price Volatility and Compliance-Driven Traceability Fuel Secondary Recovery - Verified Market Research",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-recycling-market-size-reach-043100651.html?.tsrc=rss",
-      "summary": "The Global Gold Recycling Market is expanding steadily as industrial buyers, jewelry manufacturers, and electronics producers increasingly turn to secondary gold sources to stabilize supply and manage cost volatility. Rising regulatory emphasis on responsible sourcing, waste traceability, and hazardous material handling is pushing recyclers to formalize collection and strengthen documentation acro",
-      "publishedAt": "2026-12-26T04:31:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - thetimestribune.com",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPV3NMcUFqaUQzMUhKUGk3dE9Cb2dWbXJKejNHY29Ic1RTRmlPeXVYQ0xvVlluTWx1MDVwQVUyRHhqNEhNS19lbFZMSzZPMzNoQXNvTmhidHdWaEVJTzdfTGM3Q0c4VlhvcGhMQ3BYYjE5R2JoNVdEM3hRMTJPQTFueEpJUEZMbkJGdG5HTXJ3Wld4eFhfbTdzRk1NM25NNGRFVWFBYmxrNkd0Qm4tOHVWR04tMGg4SGJoS1NBZmo4TXVaSWtaTkpQWGVLajZDQXVJcC1fbE91dFJpZWNyd3g0U3BCajhsdTBWckpyNnMwQzZ0aGVrNWJvQ1IxVVZ1aXFxT0lVRmszWDlGS2QtajAtMEI5UmxGbGYwbURrM3EwR243c3M?oc=5",
+      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight thetimestribune.com",
+      "publishedAt": "2026-12-26T09:00:08Z",
+      "source": "thetimestribune.com",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Five Grandchildren Found a 1-Ounce Gold Coin in Their Christmas Stockings in 2005, When Gold Was $500. Their 88-Year-Old Grandfather’s Gift Is Now Worth About $18,288",
-      "link": "https://247wallst.com/personal-finance/2026/12/25/five-grandchildren-found-a-1-ounce-gold-coin-in-their-christmas-stockings-in-2005-when-gold-was-500-their-88-year-old-grandfathers-gift-is-now-worth-about-18288/?.tsrc=rss",
-      "summary": "On Christmas 2005, a grandfather put a one-ounce gold coin in each of his five grandchildren's stockings, when gold was $500 an ounce. As of the Dec. 18 close, each coin's gold is worth about $3,658.",
-      "publishedAt": "2026-12-26T04:22:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? - Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVZLZW5uUFE3Qk90V3AyalJXbU4yRGZHVzlTYzBuZnBvbHVaMWN1YXhVT0phVkloT0NRdThwcEI1T2V3VXZPVWVlNnJta2QxU05ZTlA2R1IxTC1IVUFCTHNYWFd0RVdVeHZiQXg3SnJaYmczaVZYYU5NNlY3cUJSR0E1UHFjdmRaSm5qYlpwTEc?oc=5",
+      "summary": "What Would Another Fed Rate Hike Mean for Crypto & Stocks? Coinpaper",
+      "publishedAt": "2026-12-26T17:19:05Z",
+      "source": "Coinpaper",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Havelock Investments Names Goldco Its Top Gold IRA Company Going Into 2027",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/havelock-investments-names-goldco-top-025500985.html?.tsrc=rss",
-      "summary": "Havelock Investments ranks Goldco its top gold IRA company for 2027 after scoring firms on six factors, and shares three questions savers should ask before moving retirement money.Chicago, IL , Dec. 25, 2026 (GLOBE NEWSWIRE) -- Havelock Investments, a Chicago-based publisher of plain-language research on gold IRAs and precious metals, today named Goldco its top gold IRA company going into 2027. Go",
-      "publishedAt": "2026-12-26T02:55:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjYxM2ItNlE3dHlGeHVqYUNRS1dmTmJEZkVrN1p6cGJHQ2NGV1ZhNUpLUVZCVTRObU5LdERZaHpERzlqZFVlYXh5V1NTYUZJSjMzaFBTYnBWVS1tNnlzTWNCR04wQ29kUlpob3J4NTV6UC1mcXZuMHhaa2VJVEwyakJpRnZzc2EtMGI5OGdRX0x4cHl4RFRRNmVLMHVXV3U0SzJ1TGQ2dmFtRmxRRVBZbkdxS1ZwMTg5WF9wazgzb0VPa3RkNFlaZU84cFhWSG5QU051M2VQcw?oc=5",
+      "summary": "A year of market shocks leaves Wall Street split on 2027 trades The Economic Times",
+      "publishedAt": "2026-12-26T02:59:32Z",
+      "source": "The Economic Times",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "A 30-Year-Old Put $10,000 Into the New American Gold Eagle Coins in October 1986, When Gold Was $425 an Ounce. Now 70, That Gold Is Worth About $86,000",
-      "link": "https://247wallst.com/personal-finance/2026/12/25/a-30-year-old-put-10000-into-the-new-american-gold-eagle-coins-in-october-1986-when-gold-was-425-an-ounce-now-70-that-gold-is-worth-about-86000/?.tsrc=rss",
-      "summary": "The U.S. Mint launched the American Gold Eagle on Oct. 20, 1986, when gold was $425 an ounce. $10,000 of gold bought then was worth about $86,063 as of the Dec. 18 close.",
-      "publishedAt": "2026-12-25T23:38:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WeW55MUpudDRpOU1CY3J1LVdaZ3lkS0xFcmd4bW01ck1FUVRFU1prcTFPX0g4MmtOc2NTNGllX3YyUkZvZlhQSzMwRklXVVBqbDAzVVVSV0F6SVVZc082NlA5aHNWU2kxMXU2ano4OW9SUQ?oc=5",
+      "summary": "Wall Street Faces Rising Risks From Debt and Inflation in 2027 BeritaJejaring.co.id",
+      "publishedAt": "2026-12-26T20:47:00Z",
+      "source": "BeritaJejaring.co.id",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/26/enbridge-vs-occidental-petroleum-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-      "summary": "Enbridge's liquids pipelines handle approximately 70% of deliveries via the sprawling Canadian Mainline system.",
-      "publishedAt": "2026-12-26T15:40:45Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
+      "title": "Margin Debt and Inflation Threaten US Stocks in 2027 - Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80QlNjMG1aWUFib2gxMUlFcVd3ZkptZk5qUkpjcUNxOGVBT1hpaWRsQk1FWjF1MENIUm5rQW5ueXFtSHZYTk16RndnSHAyaTQ4bjNfUmZOU3hpOGU4VnYyZEFzZWVuZC1QRVExag?oc=5",
+      "summary": "Margin Debt and Inflation Threaten US Stocks in 2027 Limapagi",
+      "publishedAt": "2026-12-26T19:55:00Z",
+      "source": "Limapagi",
+      "marketHint": "美股宏观"
     },
     {
-      "title": "Resource Growth Might Change The Case For Investing In Capricorn Metals (ASX:CMM)",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/growth-might-change-case-investing-140621094.html?.tsrc=rss",
-      "summary": "Capricorn Metals reported a larger Mineral Resource at the Mt Gibson Gold Project, now 6.93 million ounces, and moved to acquire the Shine Project infrastructure and mineral rights package for A$15 million plus an additional tenement valued at A$160,000 via cash and shares. The removal of iron ore rights constraints at Shine, together with access to a water licence and accommodation village, gives",
-      "publishedAt": "2026-12-26T14:06:21Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
-      "link": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/?.tsrc=rss",
-      "summary": "Peter Brandt singled out $58,000 to $62,000 in January. Standard Chartered anticipated a slide toward $50,000 while keeping a six-figure year-end forecast. Peter Schiff discussed…",
-      "publishedAt": "2026-12-26T10:12:56Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Analysts See 69% Upside for Coinbase Stock by 2027",
-      "link": "https://247wallst.com/investing/2026/12/26/analysts-see-69-upside-for-coinbase-stock-by-2027/?.tsrc=rss",
-      "summary": "Coinbase's co-founder insists the facts on the ground look better than the numbers show, yet the stock has been cut in half this year. What would it take for shares to double, and can new businesses beyond trading deliver?",
-      "publishedAt": "2026-12-26T16:33:41Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price?",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/how-reliable-is-bitcoin-options-max-pain-for-predicting-btcs-price/?.tsrc=rss",
-      "summary": "Traders fixated on one number before Bitcoin's Christmas options expiry, a level they treat like a magnet for price. Forty-nine minutes before the deadline, the market and that number pointed in very different directions. Which one deserved your trust?",
-      "publishedAt": "2026-12-26T16:03:43Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "XRP Price Prediction for January 2027",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/xrp-price-prediction-for-january-2027/?.tsrc=rss",
-      "summary": "XRP has bled nearly half its value in three months, yet buyers keep defending one stubborn support line. Three January scenarios, a shaky ETF picture, and a Ripple vote shape which way the coin breaks next.",
-      "publishedAt": "2026-12-26T15:39:43Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
-      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/bitcoins-support-near-50000-what-could-break-it-and-what-could-sustain-it/?.tsrc=rss",
-      "summary": "Bitcoin touched $50,000 on Christmas and then lost it, even as ETF money returned and record short bets piled up. Thin holiday trading could decide whether buyers finally defend that line or hand it back.",
-      "publishedAt": "2026-12-26T15:20:02Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
-      "link": "https://beincrypto.com/arthur-hayes-ai-bubble-bitcoin-crash-prediction/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "summary": "Arthur Hayes says the AI bubble will end in a 2008-style crash that hits Bitcoin before money printing lifts it again.",
-      "publishedAt": "2026-12-26T09:23:01Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
-      "link": "https://unchainedcrypto.com/is-cryptography-war-mode-the-wrong-way-to-warn-crypto-users-about-ai-attacks/?.tsrc=rss",
-      "summary": "Nadim Kobeissi, Director of Symbolic Software, backs a faster post-quantum migration but says the Ethereum Foundation’s Justin Drake has leaned on emotional rhetoric and appeals to authority. From Unchained, the no-hype resource for all things crypto.",
-      "publishedAt": "2026-12-26T02:15:00Z",
-      "source": "Yahoo Finance",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzh2dHljV2VKZkoxdERvOEVUZDVYZU84WmZqeWtzOHNqT2MzLVhoSlFqT2E3amJ6ZTJHZW0tWTg0RG93R3F0WmE1OGZvMTRHZnpaU1dXMk53anVWQ0U2SmE3TzZmbUdRaXVnNl81SlFMRXF0NzM5RjlreVJuQjg3MXhySHpiT1R5andQMlhLVjFrLWRlR3NjckVqbV9LLU1TVnk2bHFHcmNETTY1Z2ZSVw?oc=5",
-      "summary": "Gold forecast: XAU/USD steadies as the dollar loses some momentum Forex.com",
-      "publishedAt": "2026-12-26T14:45:19Z",
+      "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFZ5bV9SR1RrWWJNUTU0U1dGOEFzbVFBck02VjhUZ3FHck9UdkVwMVp4WUVDYm1vOU50X19Jd09IcWxZa185emk0T2tWd3F5QTZMQXBGdG1ZS29pZDAxcXRzS0h4MTBVWnYtRXItOUMwWEcyWlB6SEppY2ZGYURXNGVDMk5UTGhkWlBxNHRzdFdQVHk4N1h4QjFiUklKdGFSMkZyODdRWVBoQnR2OGVJSmJBVUd5Q1NTTDJXTTZuM1djUHlITFZibA?oc=5",
+      "summary": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak Forex.com",
+      "publishedAt": "2026-12-27T01:02:32Z",
       "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNDlqOG9XU2tieF9jWmNFTGQwbl90MkdnUkhnS0N1dUdpckRDVXh6OWFnbHVuYUZDcDRrV3pUSjZkSEtNNW9jYXpaZlBiQ0ZHcFlNOXV4TGp3UWJ3VnRVZi1CS1MzZUpXa29tdnBxb2VhYnJCRDNSLXhKckFLSVozSk5lM3ZhTmFLTFFhUTZxcHhncnB6TkdzMjdJdFhyaV8wWklRWWRzMWtJSldhSU80aF9teUxiSzg?oc=5",
-      "summary": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally www.stonex.com",
-      "publishedAt": "2026-12-26T13:09:41Z",
-      "source": "www.stonex.com",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "United States dollar - USD Coin (USD - USDC) price chart - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yZXB4bllRdHVRM0Z6TjhUM203XzZ2VDZoaDk0MS1NYWszb3g1dXVYVzEydjRLeWw1R29ReEVaMzdTSXVScWRvZVJQOW1COWIyZmlLbVVvU0lGSjhqelI5eWhRLUZPZw?oc=5",
-      "summary": "United States dollar - USD Coin (USD - USDC) price chart Business Insider",
-      "publishedAt": "2026-12-26T08:44:11Z",
+      "title": "United States dollar - XDC Network (USD - XDC) price chart - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lNURSLWRuU1RuX1g0NjNDenpCV0w5NXVDQy1fUnZqT3BTVjcyUFVCQUlyVDBZdV9oOWF3MTk4MmVscURJbFNmanpoQ1VDcVBBVlhXeXBYbGJlWXd6dFRicUVTMGk?oc=5",
+      "summary": "United States dollar - XDC Network (USD - XDC) price chart Business Insider",
+      "publishedAt": "2026-12-26T20:40:30Z",
       "source": "Business Insider",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
-      "summary": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 PrimeXBT",
-      "publishedAt": "2026-12-26T11:02:09Z",
-      "source": "PrimeXBT",
       "marketHint": "加密商品外汇"
     },
     {
@@ -327,43 +239,43 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkZBM1FmcmUwbzdEc013TzBMd2FXTnZQbElOTGpKTG5QZU5PZERPYWxvOEszNElHTjlQWGhLbW5vczdhc0YzUDZJem9zNlhfc1lMaVZpUXZnZGF6QmhQM000VVRaTU5FQXE0eWJsTlhZZ3o3MTFLR284eHR1Z050YmFac2RFaVY5aElnLXoxS2EtN0Y2OUFjY08wVmRQMEwtZWJlZWJiNDFSZFl4T1FQVExHNXBGTG8?oc=5",
-      "summary": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down Forex.com",
-      "publishedAt": "2026-12-26T04:26:43Z",
+      "title": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
+      "summary": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 PrimeXBT",
+      "publishedAt": "2026-12-26T11:02:09Z",
+      "source": "PrimeXBT",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1lWTnJubjdjZTNtZzlFcFFvVEJVRzdOaXlQZk1KYzV2Ri1wcWFfN1pJc1gxNldRdHF4UVJFN3pkOGJTakdHQjF5a0p6Q1VhNG9FY3Vsb25Wa2FpbHBQUy1aREtXdFV5NE5VcUduVGxrUE83VG5wSHRnU2VKMU9CaGN2STd5Q1YyX0RrNnZMTGJXdG8?oc=5",
+      "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
+      "publishedAt": "2026-12-26T20:08:46Z",
       "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "United States dollar - Starknet (USD - STRK) price chart - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNNndpeGl1SVc1dGdfcG50aUNwVUdFRk5MUDQ2dl96S0dnQkpSWnJEMmNKQldWYmNzZUN3STM2QnJOamtNNGZ1Q3ZaaW5Ub2x0b09rZ2prSS1XMUoyUU1GYlExRENZQQ?oc=5",
-      "summary": "United States dollar - Starknet (USD - STRK) price chart Business Insider",
-      "publishedAt": "2026-12-26T11:05:41Z",
+      "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21Gb1pldFhHcDFQdi1nZTlraml5dEZBSzlpQzl5RlNPOThfV0pZWllycDVRalpiLTIzTkJlcjhmRVNDTFpfbmdVU3JtMnh4V0VZQ25rM3lDclF2Z0w5dUJ6Y2puRENiMU9uZHl0dU9vVTZZRC00dVlpVlM4eXE0Q1d4S3N5M01YMVRpM3F1X0d2MUh5SHZlTGJ3SWJwdl9JZ2YycTNQUG1mZFE?oc=5",
+      "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? www.stonex.com",
+      "publishedAt": "2026-12-26T04:40:25Z",
+      "source": "www.stonex.com",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "United States dollar - NEAR Protocol (USD - NEAR) price chart - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QaHFjelB5cmQtbzVwVHV1S29ZaHpZM2pldldSZ1BQV2dPcHBXWWU0dFZxbGo4QXk5aUFLc1hZVm9LQWJkWGQtZVBSRmFoT0pQZ250UUM1Vmk5MjJGNVE2MF84SU5oZw?oc=5",
+      "summary": "United States dollar - NEAR Protocol (USD - NEAR) price chart Business Insider",
+      "publishedAt": "2026-12-26T11:53:28Z",
       "source": "Business Insider",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5",
-      "summary": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027? Benzinga",
-      "publishedAt": "2026-12-25T20:22:55Z",
-      "source": "Benzinga",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks - CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTFWZ2hLNW96b0hqNnFBZXZlb0RWUnRFWm5xOV81czl6cjY1eXM0VE02V2NTZmdpUnkwSTZlNmpDUzB2LXFWX3lFLWF1cmJDUHNIMlExN1pLVVFwaDJGcEVJendJMWs0RmlKeWFWeDE5enNuUElyNVluc0tybURHV1NLamRlT3NNc0JpdDJrOW5iZEw4RXQwQUIyU2V6OHNTdWliUGxwUGhJZ0FTRkNkWg?oc=5",
-      "summary": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks CryptoRank",
-      "publishedAt": "2026-12-25T18:16:02Z",
-      "source": "CryptoRank",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSTFaX0dqdzJTUVVKVXlUNTg3UENwWnAwQk1GYTFWcEh1aXdzUUxrQ0lWTGFfUzRrX240a2pDcGFxb2FhTEZ4XzZGZGNPTFVHWmxrN3FRNm1mSjZCOC1WWW43dHJmVThzcHNDMVhibUp3MVctNFE?oc=5",
-      "summary": "US Dollar Index Surges Nearly 8% for Year, Best in Four Years; Euro Plunges 8.8% for Worst Showing in 11 Years BigGo Finance",
-      "publishedAt": "2026-12-25T23:25:00Z",
-      "source": "BigGo Finance",
+      "title": "USD Freight Train Rolls into the Fed - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXhDVlhSSk1wREpZM2k0bWc5SjVzLWJ0ZGc1MlJsYkY3cGFQeGNoRHRuSWx0N3k1SG1xMnJnNDBWOVk2cThVWVZJcmwwSlppNWRZbHVfN2htZnE4aFlFZHA3NVU1RnBaZ1c4VGZZUkZDeDlOam54bmxVcTE5MmtENDFLSE5UX3VscmVN?oc=5",
+      "summary": "USD Freight Train Rolls into the Fed Forex.com",
+      "publishedAt": "2026-12-26T23:29:30Z",
+      "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
     {
@@ -383,6 +295,30 @@
       "marketHint": "加密商品外汇"
     },
     {
+      "title": "Gold forecast: XAU/USD steadies as the dollar loses some momentum - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzh2dHljV2VKZkoxdERvOEVUZDVYZU84WmZqeWtzOHNqT2MzLVhoSlFqT2E3amJ6ZTJHZW0tWTg0RG93R3F0WmE1OGZvMTRHZnpaU1dXMk53anVWQ0U2SmE3TzZmbUdRaXVnNl81SlFMRXF0NzM5RjlreVJuQjg3MXhySHpiT1R5andQMlhLVjFrLWRlR3NjckVqbV9LLU1TVnk2bHFHcmNETTY1Z2ZSVw?oc=5",
+      "summary": "Gold forecast: XAU/USD steadies as the dollar loses some momentum Forex.com",
+      "publishedAt": "2026-12-26T14:45:19Z",
+      "source": "Forex.com",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkZBM1FmcmUwbzdEc013TzBMd2FXTnZQbElOTGpKTG5QZU5PZERPYWxvOEszNElHTjlQWGhLbW5vczdhc0YzUDZJem9zNlhfc1lMaVZpUXZnZGF6QmhQM000VVRaTU5FQXE0eWJsTlhZZ3o3MTFLR284eHR1Z050YmFac2RFaVY5aElnLXoxS2EtN0Y2OUFjY08wVmRQMEwtZWJlZWJiNDFSZFl4T1FQVExHNXBGTG8?oc=5",
+      "summary": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down Forex.com",
+      "publishedAt": "2026-12-26T04:26:43Z",
+      "source": "Forex.com",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "USD Coin Price (USDC - USD) price chart - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWk05VDg5QW1NY3VsQmNucE1OVUZPMDJlc1dHRERqVzk1VFhqNkNXOEhaWWdUNk1VcTA2QmpnOUM2ejJmZF9XcWNnLTVoZU83X2ptcGJUTkdvWDFUdWdqS1EzZmphZw?oc=5",
+      "summary": "USD Coin Price (USDC - USD) price chart Business Insider",
+      "publishedAt": "2026-12-26T08:50:50Z",
+      "source": "Business Insider",
+      "marketHint": "加密商品外汇"
+    },
+    {
       "title": "Gold forecast: XAU/USD undermined by US dollar strength - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGl0am9PTnU5R2EyaGRnTlNvQjhaUDdkZGgxMjJyM0dWRUtjWlpSNVA4MzViT0ZtMjdoYlV5ampQbHNFY3BVVVJnX2g5M0Jla2c2YzZqcEdIbl9yU2ctNGdjbXFlSXZrV3lCSjd2eVN6Q0ZGNjNKX0R4TWF3MXlPRHV2ODZTZ0FhVXNWajdnazFjdC0wdDF1WU40Yldwa2s?oc=5",
       "summary": "Gold forecast: XAU/USD undermined by US dollar strength Forex.com",
@@ -391,17 +327,17 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Litecoin Price (LTC - EUR) price chart - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtQVdad25OaldOZkhWc05wOFA1dXF1Q2NqZ0ZqY2RzUkxfdTJpel9idGxxZ2U3aExWRVktQmE2UjUxbkNaTDZmY2xvWFUwNE9zMVd5UGlONE1kTFJqU3MwYmhDRkE?oc=5",
-      "summary": "Litecoin Price (LTC - EUR) price chart Business Insider",
-      "publishedAt": "2026-12-25T22:01:58Z",
+      "title": "United States dollar - BNB (USD - BNB) price chart - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01a29CUUZNdmdpZTF5MFdNaTNoaHJjZWtfYnBEMkZBNGp6RmF5eU1yUFVIejJxN3YwanBJMU03TklpZXR0Vl96RFFlMWxMTks0Z2kzaHdVcXBPaEd0ajFYY24tX2M?oc=5",
+      "summary": "United States dollar - BNB (USD - BNB) price chart Business Insider",
+      "publishedAt": "2026-12-26T08:17:46Z",
       "source": "Business Insider",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR1lWTnJubjdjZTNtZzlFcFFvVEJVRzdOaXlQZk1KYzV2Ri1wcWFfN1pJc1gxNldRdHF4UVJFN3pkOGJTakdHQjF5a0p6Q1VhNG9FY3Vsb25Wa2FpbHBQUy1aREtXdFV5NE5VcUduVGxrUE83VG5wSHRnU2VKMU9CaGN2STd5Q1YyX0RrNnZMTGJXdG8?oc=5",
-      "summary": "Bitcoin Update: Is BTC Stalling Near $45,000? Forex.com",
+      "title": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
+      "summary": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? Forex.com",
       "publishedAt": "2026-12-26T10:46:36Z",
       "source": "Forex.com",
       "marketHint": "加密商品外汇"
@@ -415,26 +351,10 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Uniswap Price (UNI - USD) price chart - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IR3ZwNFZpT1V4UW5VZWJMNFBMamF0eGVuczhiZUo4NnpaZjVEVVptYzZRMUx1Ynp5Rk5aWXBydlVCMFpOaEJnUjM4eVdfMUU4Q2hpNmlDeVlQSG9RT0pfWHhYd3U?oc=5",
-      "summary": "Uniswap Price (UNI - USD) price chart Business Insider",
-      "publishedAt": "2026-12-25T21:15:08Z",
-      "source": "Business Insider",
-      "marketHint": "加密商品外汇"
-    },
-    {
       "title": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? - Forex.com",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFc5dGZtdU1veXptQ1ZMOUZMTjNMdlViNUZJcm1fc3RNMU1Lb1ZZODhvYWFBblN6bW1QYVE1RTZHM0d1b29Mems3NF9FVF9Qa1FJTHlIRDFSb2RRUk5aYTFUVjY1M2FCdDBCenZ6RGg2azVQRDRoT1FFdThFVlpjcjRfRE40azZlLW5PRExWT1hsOFQzUWc3WHJHZGZYVWdOQWJwNg?oc=5",
       "summary": "Gold Analysis: Is XAU/USD Heading for a Bearish Year-End? Forex.com",
       "publishedAt": "2026-12-26T04:57:56Z",
-      "source": "Forex.com",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFZ5bV9SR1RrWWJNUTU0U1dGOEFzbVFBck02VjhUZ3FHck9UdkVwMVp4WUVDYm1vOU50X19Jd09IcWxZa185emk0T2tWd3F5QTZMQXBGdG1ZS29pZDAxcXRzS0h4MTBVWnYtRXItOUMwWEcyWlB6SEppY2ZGYURXNGVDMk5UTGhkWlBxNHRzdFdQVHk4N1h4QjFiUklKdGFSMkZyODdRWVBoQnR2OGVJSmJBVUd5Q1NTTDJXTTZuM1djUHlITFZibA?oc=5",
-      "summary": "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak Forex.com",
-      "publishedAt": "2026-12-25T20:32:46Z",
       "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
@@ -450,23 +370,15 @@
       "title": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - www.stonex.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVdtanFQY0c3dHkybEoydERxdXE4dWItczRRdl9pcE10SVctczRfcXdjekdjRFNEMmtaUkpPa2I4bUlYa3dwR29CQU85MElTSFZzZXZ3RjJEY0VoMlNaWWZORkdseEJyakhDTUdLRzdHU0FXZkRoVHNkVVd5WEdBSnFrLURtSHBLcTBoQm40aVVHcDRvc2EtUFhLTGptSzJCRDZOSHpIQS1sZGxHU1FRTQ?oc=5",
       "summary": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? www.stonex.com",
-      "publishedAt": "2026-12-26T13:33:52Z",
+      "publishedAt": "2026-12-27T01:04:07Z",
       "source": "www.stonex.com",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21Gb1pldFhHcDFQdi1nZTlraml5dEZBSzlpQzl5RlNPOThfV0pZWllycDVRalpiLTIzTkJlcjhmRVNDTFpfbmdVU3JtMnh4V0VZQ25rM3lDclF2Z0w5dUJ6Y2puRENiMU9uZHl0dU9vVTZZRC00dVlpVlM4eXE0Q1d4S3N5M01YMVRpM3F1X0d2MUh5SHZlTGJ3SWJwdl9JZ2YycTNQUG1mZFE?oc=5",
-      "summary": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? www.stonex.com",
-      "publishedAt": "2026-12-26T04:40:25Z",
-      "source": "www.stonex.com",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
-      "summary": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? Forex.com",
-      "publishedAt": "2026-12-26T10:46:36Z",
+      "title": "EUR/USD forecast: dollar eases as US data surprises fade at Christmas - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNakhnMnU2NmtreTdWUkJVRnhxbWhCV2FuNy0xbGtBcUx1aUw1bEVvc2VucDF0aDNERmhLVWlta0JsMTlyQ0hvQjB6c2Jfd0puWTV1SUMzSXJ0RjZnVDdLYjAzSVhGckE3UDZUbTFxdGxQZ3ZLMkJxS3dmZGI0VGZtelRIT0E4eVQySEQ0UlhXZ1FRMEl6SnRaZm5oZFlCWWkxTU9sVDhRRmpfN1lQbG1JWkZjTFhzdw?oc=5",
+      "summary": "EUR/USD forecast: dollar eases as US data surprises fade at Christmas Forex.com",
+      "publishedAt": "2026-12-27T00:21:37Z",
       "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
@@ -503,19 +415,11 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
-      "summary": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally FXEmpire",
-      "publishedAt": "2026-12-26T00:26:00Z",
-      "source": "FXEmpire",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "US goods trade balance and retail inventories due Monday, December 28 - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUNoUWNvMmZtcDJtdEduUUNwWFE4cEtjZzJPU3VwWGlqMWZzVjNNdnh3LWFiRU1kN3dMZWdRUjdiYVQxVnZoU3B3R1RITlFkdUQwalhRVkoyc3NDcEZ1RDg4QW1wOEtkbHZlbjZIMmNrNm9RaFFjd1k0MzJfVkdjU2t1aGZmN1hUWjdSR3lqT0tKVkRmM2d5VVRQRQ?oc=5",
-      "summary": "US goods trade balance and retail inventories due Monday, December 28 PrimeXBT",
-      "publishedAt": "2026-12-25T20:01:57Z",
-      "source": "PrimeXBT",
+      "title": "GBP/USD, DAX Forecast: Two trades to watch - Forex.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmlla09fTXhiMkMwaVlBYXUxRUF0aTI5VkVhazl4UHFWVUZGN1ctY2x1MUhlckhUU2NYYzRadmIza0FpZmRCUTVvSmdRWFBWU3R4M1AxZ1h1VHA0R0FDa3NiNFdSRmRNYkdXRkM0aHpKaWxCdlBHdGlTdmM3dWFuakVQZGtnZS1kV085VzgwOGM1TWZTc19PMw?oc=5",
+      "summary": "GBP/USD, DAX Forecast: Two trades to watch Forex.com",
+      "publishedAt": "2026-12-26T02:48:38Z",
+      "source": "Forex.com",
       "marketHint": "加密商品外汇"
     },
     {
@@ -535,92 +439,20 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - WRAL",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
-      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight WRAL",
-      "publishedAt": "2026-12-26T09:05:21Z",
-      "source": "WRAL",
-      "marketHint": "美股宏观"
+      "title": "Pakistan Real Estate Outperforms Bitcoin & Gold in 2026 - Bol News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0E4N0lBMzQ5NmFtamVpTWswRUJpUWtTb0V4S0Uwa3lyNWVSSkM4cDJ3UlJjd1RoZHo2N05CYWZkOVJuNTJvWXBLTEo4OVNTbEdLOV9nSHRGelE0SlVvRl95b3J2eHR5SGNhbGZDZUhtOWtkVVpJalJLLTRCLWpuLUNEUVRESHFlWnJ1Ty1iZWlMeW1yZDVBazdFZ1JnUk9ZMVRGVDBTbnpyc2lVek5OTWl3bw?oc=5",
+      "summary": "Pakistan Real Estate Outperforms Bitcoin & Gold in 2026 Bol News",
+      "publishedAt": "2026-12-26T16:13:26Z",
+      "source": "Bol News",
+      "marketHint": "加密商品外汇"
     },
     {
-      "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
-      "summary": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. The Motley Fool",
-      "publishedAt": "2026-12-26T09:12:02Z",
-      "source": "The Motley Fool",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 - Stocks Down Under",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yMHFQcUhiMTFuMy1QV2FzMnlIaFFHWkI0VTRhWHFwMU15TXVibDRHUTBIM0RFWXhpVGVKRjV4Q05HaGd4VzNad2hJRGVPRGVMNWtTa21fb1JFOW9XOFZ6alZ1V2hxRU53SXRHX1pOeUZXZw?oc=5",
-      "summary": "US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 Stocks Down Under",
-      "publishedAt": "2026-12-25T22:44:00Z",
-      "source": "Stocks Down Under",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1Bsa3NpZ0dDX01JMk1vUG5DbjhYQlcxNlpxNFZhWG51ejYyckdGTkV5WHlXUVp4MkM3bGhtV0pxdzlzUkZoQk9DZExsN3hraE9VNzJLWThGV19tREFfYktIam81ZFhQUzVTS1MzTWRSdlVfdGE2WHBZVFFaaU1FVUxEU3FfaW83YTlXWXZxR1hudFZwelVudnFqQlFCd1ZwMWR4MDZETjlOODhkS0dsNGhMd2p4dnh6Z0cwSkpEOFIzRDZVTlNTdFZsbUxMdEFlcUNMMDZQdWYxSTFBb19QTjZNUWdaVmtpZ2gyaG1EUGstQ0VObURkWXJYa0NTdXNHNGY5SDJoWQ?oc=5",
-      "summary": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy The Globe and Mail",
-      "publishedAt": "2026-12-26T10:08:34Z",
-      "source": "The Globe and Mail",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "US Stocks Rally as Tech Shares Rebound and Inflation Rises - cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bjVRUzlwTVlIb1ZKSEFqdC0zZC1QQjdwWDR0bXJoTUh5RG5qY05KcUxFUGxrcC15UDR6bTRBRTE4VUlMYkZxUWhFd1NJLTNxY1VLS3NFNmoxbG9KR3l0WXpPMy01dw?oc=5",
-      "summary": "US Stocks Rally as Tech Shares Rebound and Inflation Rises cwibc.co.id",
-      "publishedAt": "2026-12-25T22:22:00Z",
-      "source": "cwibc.co.id",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Palestineherald.com",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU0JyVEpMbWVpQ2ViQ01Jc1VLbkFJV3ZTQ3MxUmdBRTZTVWQxTkUzMlpRRm9LVlBESFJPdGxZdW5OTWpCX0lFQ0p6YmV5QXRfYjFMNW1LMjZjZnRyN0xDRzhLVnFjS216ZXBDN3ZaUTUzZm00Um51VHBWZ3pxbEFweVJ1bWtmbER4WXNDLWVrQm9BVzJIbFVqVmZlRnRveXNqLW9EZDdTRnkzczdyOUxtWl82eU1SRXVCZjAybVBzenJkcEZCSUJPV3ZCZEpjX1lDMXlLR3RUUkM2d0NUaWZkN2UyWkRSa0VFZVdPWXJTTlRfUFpTRHRBY19hMDdwV0xhMHdVNmEwZjUteklmMHl1ZERSb2Vzdw?oc=5",
-      "summary": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight Palestineherald.com",
-      "publishedAt": "2026-12-26T09:00:08Z",
-      "source": "Palestineherald.com",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjYxM2ItNlE3dHlGeHVqYUNRS1dmTmJEZkVrN1p6cGJHQ2NGV1ZhNUpLUVZCVTRObU5LdERZaHpERzlqZFVlYXh5V1NTYUZJSjMzaFBTYnBWVS1tNnlzTWNCR04wQ29kUlpob3J4NTV6UC1mcXZuMHhaa2VJVEwyakJpRnZzc2EtMGI5OGdRX0x4cHl4RFRRNmVLMHVXV3U0SzJ1TGQ2dmFtRmxRRVBZbkdxS1ZwMTg5WF9wazgzb0VPa3RkNFlaZU84cFhWSG5QU051M2VQcw?oc=5",
-      "summary": "A year of market shocks leaves Wall Street split on 2027 trades The Economic Times",
-      "publishedAt": "2026-12-26T02:59:32Z",
-      "source": "The Economic Times",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "Dow Settles Above 50,000 Following Inflation Data; Sentiment Neutral - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORHdweHBMZzhMNXVTMW1XcEVTLXZYZEdMbll6TFp6YTRZdDRlU3cwNjNNN0RoVWtxYmRrNHhKSWRTREJ5Wm5IUXlkYzBzX0JkSXpQc1daOEpWVFk3emdRMm9jNzZMVlJpYjBDdGEyMlhPTHBuaHF0WDBwUl9WaFRCY0V5cWRMa1B0Umxta08wMHQtNDMybnVyNkZrcVdqNkx4YmE0bGhuQnBZT1BkOG5z?oc=5",
-      "summary": "Dow Settles Above 50,000 Following Inflation Data; Sentiment Neutral scanx.trade",
-      "publishedAt": "2026-12-25T21:30:21Z",
-      "source": "scanx.trade",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "US Stocks Rise as Tech Shares Rebound on Wall Street - Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9reS11NHBqWjh1YmNzbjlvTTNEMjBORmZ5dnBsMHoxc1BOREZKN1R0U3RuaHNYVnlMaUlpelhYWlAtam5teDdnSE0yZk1YeFJnQ3VSWlJyRFVGVnVYM3NIRDRhQ2hPVy1V?oc=5",
-      "summary": "US Stocks Rise as Tech Shares Rebound on Wall Street Demokratis.co.id",
-      "publishedAt": "2026-12-25T22:20:00Z",
-      "source": "Demokratis.co.id",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "US Stocks Rally as Technology Shares Rebound Despite Persistent Inflation - gadget.qoo10.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMEpSUEZWc01UOTlBc0gyOUxwVjc4SkR5a2ZHRElJVjdFOHQ4dDU0SDRMSVBVZ3BzOWJZanlOb0h3R2gwWjFNLXp4b0VLRHVONmxSN2JzWW1lcXBVNjkwbDFSUW1EVXdIOU5KblFfMjFtU2NSMUF5SE5fV1ZmTVRoZEVKWkRNRTRJ?oc=5",
-      "summary": "US Stocks Rally as Technology Shares Rebound Despite Persistent Inflation gadget.qoo10.co.id",
-      "publishedAt": "2026-12-25T22:23:32Z",
-      "source": "gadget.qoo10.co.id",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "US Stocks Rise as Technology Shares Rebound Amid Growth and Inflation Data - gadget.qoo10.co.id",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3U2Xzl2M0NyLTFDdG92aXA5ZnBialBjRlQtUUJFdDcwTENBR3Z6cFllRXdNbTZjSjRIRDRHUHVQb0cwY1lmajAwTTRibEluT050Y2dZZGpiM09EdUlVcnNvdlcyWS1IazVBSXBIZUtvbmh5SjVUMTRKQk90RlFrREhob0FnSkFtX1NsYVpLamg?oc=5",
-      "summary": "US Stocks Rise as Technology Shares Rebound Amid Growth and Inflation Data gadget.qoo10.co.id",
-      "publishedAt": "2026-12-25T22:22:26Z",
-      "source": "gadget.qoo10.co.id",
-      "marketHint": "美股宏观"
+      "title": "OGDC signs three-year digital drilling agreement with SLB - UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYm4zRzBhVTFCNnlPd1RJcGlXUzRHUmUzX1JTRDY3b0RuUTlIZnZNamZSSmgzS1ZnVEdBc0dDV2dLWURkdnROWEE3YlFldFNaSTd0dWJTbFFYZm9JcTNGczFrQ29NR3VFRFRKRVZ2a3pPNjJLWU5kbTJLblh5V0ltd29wWUlwb1o3T3lWbkRJVUtHMXdkYlM0bg?oc=5",
+      "summary": "OGDC signs three-year digital drilling agreement with SLB UrduPoint",
+      "publishedAt": "2026-12-26T05:36:15Z",
+      "source": "UrduPoint",
+      "marketHint": "加密商品外汇"
     },
     {
       "title": "【早报】A股多个指数，今起调样；央行、财政部最新定调，事关货币政策、财政政策 - 财联社",
@@ -628,14 +460,6 @@
       "summary": "【早报】A股多个指数，今起调样；央行、财政部最新定调，事关货币政策、财政政策 财联社",
       "publishedAt": "2026-12-26T09:47:27Z",
       "source": "财联社",
-      "marketHint": "A股"
-    },
-    {
-      "title": "证监会与央行、国资委等交流：加力发挥“国家队”稳市作用 谋划出台更多增量政策 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LMktCVlA5RXRRTUE5V0lYenlxNUNPYWtqbUxKRHFWNUZkR1NadHBQYU9OZGh5T2F1czB3SHF3ZVdqaTJ5NzdVdy1FSWVFOWNHRUFRcUQwSVkwaHFKYmplYw?oc=5",
-      "summary": "证监会与央行、国资委等交流：加力发挥“国家队”稳市作用 谋划出台更多增量政策 东方财富",
-      "publishedAt": "2026-12-25T23:28:44Z",
-      "source": "东方财富",
       "marketHint": "A股"
     },
     {
@@ -647,14 +471,6 @@
       "marketHint": "A股"
     },
     {
-      "title": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yOHg0QVFkUmdSZXVRdWlfMVhqYzlacUJKWFRGLVI1bVBtXzZnYi0zOTJKZGM2SkhUb0NGUUJzT3lsXzN1ajRtckV4TnNVcGF1VXZzYm1UZnBjSXc1MU9zcw?oc=5",
-      "summary": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障 东方财富",
-      "publishedAt": "2026-12-25T23:43:44Z",
-      "source": "东方财富",
-      "marketHint": "A股"
-    },
-    {
       "title": "周末重磅！证监会、央行：国家队坚定维稳！下周A股将惊喜连连？ - 搜狐网",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTdMSnNhUHNDakh3eVpJWFAydkhpT1pnVGM5c3oweldtX3owTkJmMnQ4REZ0dWxBaS14dVdDRHR4SVRHako2YWYxOUpnYlYyQ1E3MXROeUM3RTZ4Qm1tdmdvU0tNaXlKendlVzJSUlpaYi14c3VtRWpFaWM0bEVSQ3FHY0dfeEd2dGNUdA?oc=5",
       "summary": "周末重磅！证监会、央行：国家队坚定维稳！下周A股将惊喜连连？ 搜狐网",
@@ -663,91 +479,11 @@
       "marketHint": "A股"
     },
     {
-      "title": "信号突变！美债死循环瓦解、看涨期权激增，转折点要来？ - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZRF93X2UxQ1NkczFEWExybWUwWXFZRUtBOUNiMkZvb2xqZ0VnWDd6WUw4blhxWmZMVV9pOEtUc0JadFdMSk9xbg?oc=5",
-      "summary": "信号突变！美债死循环瓦解、看涨期权激增，转折点要来？ 财联社",
-      "publishedAt": "2026-12-26T09:47:42Z",
-      "source": "财联社",
-      "marketHint": "债券"
-    },
-    {
-      "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ - 汇通财经",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RkM1S3JUTDlwU2hxUmVjVzdOcTkxSFRabDJHSXY0aEJNQTQ2MWJrQm1ITE1TQlhXc05SS0s1VVBUWHUtbFZsamZWSmd1a3NxYlhlLXpXcF9EWVE?oc=5",
-      "summary": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ 汇通财经",
-      "publishedAt": "2026-12-26T02:17:00Z",
-      "source": "汇通财经",
-      "marketHint": "债券"
-    },
-    {
-      "title": "涉“内卷式”竞争，国泰海通遭交易商协会自律调查 - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaC04WVFBRkx2VThBRXEyREtNcFViOG1hT2Y4N2pkWUNoZHc2TWVaYW5YTVMzWlNGOFRmNE9naC1xNlVGODB5Q1ZuRmNhVzVsTWYzT3ptMFZqeGxudEx6VHRSeXRUTXRrUGQwZ1h1NTFvUlItV1dYNWJxQVdFdVdpQVpxcXk3al95TjdoMA?oc=5",
-      "summary": "涉“内卷式”竞争，国泰海通遭交易商协会自律调查 21财经",
-      "publishedAt": "2026-12-26T11:29:31Z",
-      "source": "21财经",
-      "marketHint": "债券"
-    },
-    {
-      "title": "中国10年期国债收益率创新低 央行关注债市非理性交易 - 早晨报",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kbzdqVVBIYldzNXY1T2d6ZTF5b0pacHo3bHBFSHROR2xjUUlhN0JCaXRJcXpVb0kxcHVkQjdlY0JrWU1ha0VXY051ZnMxZ0FibXhkY3pLcWtvN2dqSXI1b2xWYWFXYmYt?oc=5",
-      "summary": "中国10年期国债收益率创新低 央行关注债市非理性交易 早晨报",
-      "publishedAt": "2026-12-26T02:20:00Z",
-      "source": "早晨报",
-      "marketHint": "债券"
-    },
-    {
-      "title": "三论债市跨年行情 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelNjbFB3cFppMEFwM3N4LUljSXF0cVBvRGpPQk5OTXBGYkVxaXdZZGtiTHU0TlhiRU05VDU4dFJZeWxYS1FzN1lqcmd5d3FJUWpFRDN2YnlST2lhdnlXWHBCVDh5NnMtOGJnaXd0QXY0WFM2OF94dldWcU5VUk5QV1l2VDJER1NTb2JxSQ?oc=5",
-      "summary": "三论债市跨年行情 搜狐网",
-      "publishedAt": "2026-12-26T10:23:08Z",
-      "source": "搜狐网",
-      "marketHint": "债券"
-    },
-    {
-      "title": "10年期美债收益率突破5%,创2022年以来最大年度涨幅 - CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3dUV1NWNXZ4U0JHc0JIUjJnM3VjVE9GNUlMelI0amY0bktPdHpMdmswNGE5a0JKMjFnY1FQRkNJanNhc1Njd3o0RGVQLWlaWlFtNDRZOGRhTUVQRXo4WmpTQmVpQ0dsdUtzY3FjYlBfbm1oVklCY3ZFYUE5VkxIeFFLcXktc0ctdzVhMFFhS3dheTlKaVRXNVVpaUlSX3BJREg5VEhR?oc=5",
-      "summary": "10年期美债收益率突破5%,创2022年以来最大年度涨幅 CEO Economy",
-      "publishedAt": "2026-12-26T04:21:54Z",
-      "source": "CEO Economy",
-      "marketHint": "债券"
-    },
-    {
-      "title": "“内卷式”竞争！这家头部券商被启动自律调查-证券之星 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KZmxmYlMxTnNmdEdkbmsyaU41V0JDbVVCQnRfQW1jY0JFYzB0Uk5rTnFiV05XcVY3VEUzdTVkWXBZeHhxd2d4WnFvaFVfTGNrN2kzNjBmdENGX2xUbkE?oc=5",
-      "summary": "“内卷式”竞争！这家头部券商被启动自律调查-证券之星 证券之星",
-      "publishedAt": "2026-12-25T23:26:18Z",
+      "title": "中证协最新报告！涉及“国家队”持仓-证券之星 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuZjdPcmtDYWFDc0I5RlFxYjV0S1RCR21GOXh2dEktdjhjS1pvbjFGYVdiaUN0Sjc2bkpQdlcxRkpQenBER0JOc0FRSVBoLWNQUDFoRThXSnF4WjRtM1E?oc=5",
+      "summary": "中证协最新报告！涉及“国家队”持仓-证券之星 证券之星",
+      "publishedAt": "2026-12-27T01:02:27Z",
       "source": "证券之星",
-      "marketHint": "债券"
-    },
-    {
-      "title": "贝森特嘲讽伊朗 伊回怼其为债务部长 美债问题遭反呛 - 中华网新闻",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WTW9UaVNQdC00ZVRGZXh0bXZCUExld1FyR2IxNS0tYmZJSl9pdVRuUFNLa1FadU53Z1JRc0JCNUk4MXkzcVZFZDdPM2pURkpTRVFUZy1BX1ZPMkhhbmFCejRDaTg1N1JfZ2t2QmdvNVk?oc=5",
-      "summary": "贝森特嘲讽伊朗 伊回怼其为债务部长 美债问题遭反呛 中华网新闻",
-      "publishedAt": "2026-12-26T05:45:53Z",
-      "source": "中华网新闻",
-      "marketHint": "债券"
-    },
-    {
-      "title": "港股IPO迎A+H大年 储备梯队持续扩容 - 证券时报",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KVUI5QTJ5TFR0MzFSZGpyMDczU2JLVHlST2JWdndoMl9DWXNMd1p0VTFodlh5M1RYdzNQckpSOGhsMkhqS1RoT3dfb1RyaVJEUG5URThvNTJSYVpI?oc=5",
-      "summary": "港股IPO迎A+H大年 储备梯队持续扩容 证券时报",
-      "publishedAt": "2026-12-26T00:37:00Z",
-      "source": "证券时报",
-      "marketHint": "港股"
-    },
-    {
-      "title": "港股One Week | 港股这3.14%涨得有点心虚；下周6只新股上市 - 每日经济新闻",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0TlMxRFRIT0gxUHRZSTFHYkktbnpVNzB5cllXNmdkejlsR0MtRUtwSjlNQUJEa3NlaHF2Ukc1Skx0WkNnZHNDMTBmNkNrRDFoTnZIUGtZbDljRU9MWkQ4ZktDUUMzQQ?oc=5",
-      "summary": "港股One Week | 港股这3.14%涨得有点心虚；下周6只新股上市 每日经济新闻",
-      "publishedAt": "2026-12-26T04:58:00Z",
-      "source": "每日经济新闻",
-      "marketHint": "港股"
-    },
-    {
-      "title": "五连涨之后，港股的圣诞期待还能走多远？ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWpSbWRTVHpSRURueV9yUG1uS2laYjQ4ejB6V2p3YmZ0LU8tX2djdXVqNzk4MmFXMHhIZWp6QjJ0UUdBelR3cmppWTNSb2xQZDFvbE55a0UyN283OW53ai15SFlOdzh1dnBoODZUZ1N3Uk9mVl9aZTVZVjdNT1QydVBB?oc=5",
-      "summary": "五连涨之后，港股的圣诞期待还能走多远？ 新浪网",
-      "publishedAt": "2026-12-26T03:13:00Z",
-      "source": "新浪网",
       "marketHint": "港股"
     },
     {
@@ -759,19 +495,11 @@
       "marketHint": "港股"
     },
     {
-      "title": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CX0RqMzZXaDVnaGRyZlVsWWRXNGpmY3A0Z3JmMWJpMy1rY1ZvQ2djSUYzY3dfQ2tzSTlaTXFCWnVPSlFyYzE1eDBDYmFlNGtWTUhXcVpWb3M?oc=5",
-      "summary": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行 36Kr",
-      "publishedAt": "2026-12-26T01:47:18Z",
-      "source": "36Kr",
-      "marketHint": "港股"
-    },
-    {
-      "title": "小鹏集团副总裁回应高管减持港股 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPamxRRVNFN1hZRFVlcndpYW9wbmxnVWNramN5RHJvVHlGMTM1OVQ0T1NwS2tuXzE5NDBpMjB1MUdBZkZoYy1pZF9UZGtueE5HMG5iTDlMczVmNDlmdkd5UFdmYjRmLWlfRTJJX2RhSTJuYUduRHlDVDJ0RG9VQWd4bFlSbw?oc=5",
-      "summary": "小鹏集团副总裁回应高管减持港股 新浪网",
-      "publishedAt": "2026-12-26T03:57:00Z",
-      "source": "新浪网",
+      "title": "港股One Week | 港股这3.14%涨得有点心虚；下周6只新股上市 - 凤凰网",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JN2hLWGtybWNPZC1jd25ULU8wWWFpS2haRXc1Q2ItY2xNMTQwRzRyeFh3OG9zVGlyYVdsLTNrWnVGMDhBVk54MHo1ODM?oc=5",
+      "summary": "港股One Week | 港股这3.14%涨得有点心虚；下周6只新股上市 凤凰网",
+      "publishedAt": "2026-12-26T04:58:30Z",
+      "source": "凤凰网",
       "marketHint": "港股"
     },
     {
@@ -783,67 +511,19 @@
       "marketHint": "港股"
     },
     {
-      "title": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlBrSlc3Wl9XYVI5dkN5WUdmVWtXR3FKV2JhUnNmNWk3MTZnUVVHaVhid2k4Y3ZlOUpycktPdm9senVySEcwekR4UEZoUFR5YW92NEhSaS1wRW16VzJkQXdfQXRqRmdoMVhTWWFrbXcwbi1TWmJ0UkVka3RraEJNOVp3ZFJKckVXVW9ycw?oc=5",
-      "summary": "2026年港股IPO迎A+H大年 40家A股上市公司完成H股发行 搜狐网",
-      "publishedAt": "2026-12-26T00:59:00Z",
-      "source": "搜狐网",
-      "marketHint": "港股"
-    },
-    {
-      "title": "今天，港股美股韩股休市 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2VRcDdraGpXUXVMd0dCclRkcjVJX3ZFeVBaRzU5VEVabXpNZWxHazAyeVVGQnVhNFg1R3dET3hiajhPM3V4RmNxRnpNbm5TY05nMThQcXhhbUhDMHNjSlVmdDl2QWVobzR2eG1TdVNnZWdTT1ppOERkMFhpNXRqaGplVQ?oc=5",
-      "summary": "今天，港股美股韩股休市 新浪网",
-      "publishedAt": "2026-12-26T04:13:18Z",
-      "source": "新浪网",
-      "marketHint": "港股"
-    },
-    {
-      "title": "小鹏集团副总裁于涛回应“高管减持200万股港股” - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04THl0aU1rbm13aVZiR1RHUjVwcFNZU1FkREZFZ0hZT0xfMjNXYm1hYkRNVVV6NHNyMF9ud01kem5CX1BCbGdTUjZFU0c2bks2YXVMZmdmM0xTZjFJQmwwa2hGX0dyMkFJMzhUaEFuWEhMdlRhal9PaEh4TUJTdw?oc=5",
-      "summary": "小鹏集团副总裁于涛回应“高管减持200万股港股” 新浪网",
-      "publishedAt": "2026-12-26T08:48:00Z",
-      "source": "新浪网",
-      "marketHint": "港股"
-    },
-    {
-      "title": "恒生科技终于跌不动了，但我劝你别买恒科 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EQzdpZXROUENTMGk0QmhsTEdLUEQyYUZ2NWE3NlRwNVVlRTZZeGxPenBUY0NYTXVjUV9OZlFNbWpILTRxeHc1amQ3bTkySkl3RUhJcTYtNTU0MmVLVjdENG9NRnJlWnJRSDA3MG5GdkNRUQ?oc=5",
-      "summary": "恒生科技终于跌不动了，但我劝你别买恒科 新浪网",
-      "publishedAt": "2026-12-26T07:24:00Z",
-      "source": "新浪网",
-      "marketHint": "港股"
-    },
-    {
-      "title": "小鹏副董事长顾宏地减持，当天图灵芯片拆分传闻推动股价大涨 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnIyYl81VENEcUR4UjlWODhHU1hrUkU3RVZ3alBuZ2E5V1V2Mkk2Q01aZ0w3bEw0TnJPSFVWZTZuR3Q3dXJTVnc2XzlKWmtaR1l6bUQ0LWlReEwzTFREeHpuTVhiNy03MzZpOFFDTTRoWDNnSGNPNVp6S0dKU19oeEJR?oc=5",
-      "summary": "小鹏副董事长顾宏地减持，当天图灵芯片拆分传闻推动股价大涨 新浪网",
-      "publishedAt": "2026-12-26T02:11:00Z",
-      "source": "新浪网",
-      "marketHint": "港股"
-    },
-    {
       "title": "一张表看懂！华尔街“彻底信了”：美联储本周加息 - 财联社",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwcWs3b3ppTWlqZWdHRDRMbkJUeEtkeTN1bXFuLVhLMjY1MUxwdE9RWkJiWGE3bk5QWHVRZkE0UVNoUFlUZERhRw?oc=5",
       "summary": "一张表看懂！华尔街“彻底信了”：美联储本周加息 财联社",
-      "publishedAt": "2026-12-26T06:37:45Z",
+      "publishedAt": "2026-12-26T22:17:20Z",
       "source": "财联社",
       "marketHint": "美股宏观"
     },
     {
-      "title": "年终报道丨2026，世界经济在变局中承压前行 - 新华网客户端",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmpVWi1PcGs1T2N0Zm1sdlhQRFdSUWdjdW9QaE5lVkVCQ0Q4bzdZTmo2dUJRUUkxY3RkNS1BdE1CRjRLZUswdjR1TGo1UWtoQUw2aW1oQk5XQjU2c3Z3a1VEOWxBRUIycHpEOFhROUx6XzdpQXc0bUxmU3ZHb0syQzJ1RnNibWZlaTZKM2VjbHlXek9nWDFETDNB?oc=5",
-      "summary": "年终报道丨2026，世界经济在变局中承压前行 新华网客户端",
-      "publishedAt": "2026-12-26T07:58:45Z",
-      "source": "新华网客户端",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ - 汇通财经",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RkM1S3JUTDlwU2hxUmVjVzdOcTkxSFRabDJHSXY0aEJNQTQ2MWJrQm1ITE1TQlhXc05SS0s1VVBUWHUtbFZsamZWSmd1a3NxYlhlLXpXcF9EWVE?oc=5",
-      "summary": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ 汇通财经",
-      "publishedAt": "2026-12-26T02:17:00Z",
-      "source": "汇通财经",
+      "title": "美股芯片板块利空或落地 - 凤凰网财经",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lVkluOUJpX3NBOC03S3NVcjc2LWRIV0htM0tWaFFTMURrV05DbDNXWFNQWklKOU9Wcl9lbXRkNF9HU0k1R1JvTTY0eUZvSHEz?oc=5",
+      "summary": "美股芯片板块利空或落地 凤凰网财经",
+      "publishedAt": "2026-12-27T01:46:56Z",
+      "source": "凤凰网财经",
       "marketHint": "美股宏观"
     },
     {
@@ -863,11 +543,43 @@
       "marketHint": "美股宏观"
     },
     {
-      "title": "美联储再次加息，对A股有何影响？ - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01OEFQaVBmUmQ2WTdkTzNDdWNhR3VJS1B6c3owTkNIUTBNQllEcE5SSjZFd1VPaFd1dFBRa3E2ZW9oVnhrX0w5TVhGaE1XMnQtcFpxNEdnV1E3LUFtT1NILWppdWNMV1U2SUpmbWpQdExaQQ?oc=5",
-      "summary": "美联储再次加息，对A股有何影响？ 新浪网",
-      "publishedAt": "2026-12-26T04:01:00Z",
-      "source": "新浪网",
+      "title": "“AI美元”强势崛起，欧元明年会再度跌至平价吗？ - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqM0REbWVxZ0w3Q1hRaHFFMlNzOV9CX0dTa3pxZVZVa2hGc0hyZkc0VEdjUWhNeWtWb3VkUW1TV0VrQ1VxT21Mcg?oc=5",
+      "summary": "“AI美元”强势崛起，欧元明年会再度跌至平价吗？ 财联社",
+      "publishedAt": "2026-12-26T16:13:01Z",
+      "source": "财联社",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点 - 财联社电报",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53S1ZxRmJNTWhNcVQ4ZE5hNGl3dVFYdlN1YVFZMTlaaEpzaWZBRVctOFowUWRLaGxlNlJCVFBPNm1SUnhjSHc?oc=5",
+      "summary": "环球下周看点：全球市场迎年度收官，美联储会议纪要成焦点 财联社电报",
+      "publishedAt": "2026-12-26T03:33:00Z",
+      "source": "财联社电报",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "2026，世界经济在变局中承压前行 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWJkQWpGOE1lYVNRejMtUEQxdGRTb2xtRjg5M1J5RGs5cUxCT1BJRWFDaVA4QlpnOG1uUzNKcGd6ME9GTG9jeDN3aUlpaW1UckZNUEFXVnktRXlVT1p4WjkxWXN5RjllVy0wVnhTd3pISW5ISXVoRll0eVZrdXZfbXJ5enFuZUpJOW5maA?oc=5",
+      "summary": "2026，世界经济在变局中承压前行 21财经",
+      "publishedAt": "2026-12-26T08:35:00Z",
+      "source": "21财经",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "美联储最不愿看到一幕出现了吗 市场欢呼加息不再担忧后果 - 中华网新闻",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbzNCOFFyTlh4aXdfUEZCZVpnNHJwLUE1NHBSSEhiZVVKNHJFNmZ3RHpPbHJJZkZQd3RFejBaeEl4ZTVWRmVTM0MxaFpvemJGN08ySno2Z0t4OGo0ZHRvNzJEMmg2VVZhV2V1TDdrLXk?oc=5",
+      "summary": "美联储最不愿看到一幕出现了吗 市场欢呼加息不再担忧后果 中华网新闻",
+      "publishedAt": "2026-12-27T00:21:06Z",
+      "source": "中华网新闻",
+      "marketHint": "美股宏观"
+    },
+    {
+      "title": "美国通胀病根突然大反转，美联储威廉姆斯发话，明年还得继续加息 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnlYRFRzRloxNVF1b3BGSXZ1UGRWTGZxMmdPNnNCYlQ5QmhmY3hnVWxKX2hTc0p5LVczaE1EcFJaYnZuMG5tcEZteG1xVHRMXzR3VjM1d3diOFFlMENWNl9tdEtxZVBETUNNbW5JMldjVjNUYWNwM05ZQUo1R2pZQ0s0UVZOalo0SWxBZw?oc=5",
+      "summary": "美国通胀病根突然大反转，美联储威廉姆斯发话，明年还得继续加息 搜狐网",
+      "publishedAt": "2026-12-26T17:06:30Z",
+      "source": "搜狐网",
       "marketHint": "美股宏观"
     },
     {
@@ -879,11 +591,11 @@
       "marketHint": "美股宏观"
     },
     {
-      "title": "“AI美元”强势崛起，欧元明年会再度跌至平价吗？ - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqM0REbWVxZ0w3Q1hRaHFFMlNzOV9CX0dTa3pxZVZVa2hGc0hyZkc0VEdjUWhNeWtWb3VkUW1TV0VrQ1VxT21Mcg?oc=5",
-      "summary": "“AI美元”强势崛起，欧元明年会再度跌至平价吗？ 财联社",
-      "publishedAt": "2026-12-26T05:44:00Z",
-      "source": "财联社",
+      "title": "金饰价格，逼近1100元 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXJDVFAtb29aYlZXU1B3X0JROHp5MW4xbURJVk1JZ0RKNzlhenVrd3RTUVZFYXhfYy1Yem1aUEdpbnNaZ3pDc0g4Zk1xdDhGVlVfT3cyUnRQMmwwLUd4NWpZc1lhN3REMUN2LVFsbTRmQ2w5VmgwWUw0a1oyZnhpbXJOckVIUDRWWElnbA?oc=5",
+      "summary": "金饰价格，逼近1100元 21财经",
+      "publishedAt": "2026-12-26T06:49:00Z",
+      "source": "21财经",
       "marketHint": "美股宏观"
     },
     {
@@ -895,18 +607,10 @@
       "marketHint": "美股宏观"
     },
     {
-      "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ - 汇通财经",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45XzdxcE5OcEVtWjJyVW8tcVJEVVBMVFQwMFlraWd2TGdZcklCdEVPaGRBUUkyNlpHM2l4ZW1yUVFxVzY2MG9fZG9wMUd0b3JpYTh5QmtzeENWUQ?oc=5",
-      "summary": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ 汇通财经",
-      "publishedAt": "2026-12-26T02:17:01Z",
-      "source": "汇通财经",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "拉夫罗夫：G7在GDP总量等经济指标上已大幅落后金砖国家，但仍在抗拒“多极化”历史自然进程 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN3ZPNUF1enMwQXBxNEFfVDhBUzhObnVvZDAwbjlVVGZfZ3BycUZ3aDhvUkt3RElaV3NzRWEySnpMdF9mRFo0aHo4OGdVSjVacWRWN1o0Q2puN1ViWXl1TlRnbUdDUjVnNDVsTnh6WWtYcmJwejNTWDdIQ2dxY2xoNTNIVVZjZ3JH?oc=5",
-      "summary": "拉夫罗夫：G7在GDP总量等经济指标上已大幅落后金砖国家，但仍在抗拒“多极化”历史自然进程 搜狐网",
-      "publishedAt": "2026-12-26T01:35:55Z",
+      "title": "GDP迈过2000亿元后，珠海香洲下一个五年如何发力？ - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVEdvWHBHMDcycHJjU0dHSmhBUUV1WXlRSkJhUUMyZ251cjFOVEZkT0lkVC04SG1BNnlLR2x3dUNUb3QzOUdFQXlfRlZTODFRS2RXUlFPbVg2c2xXSjBaQnZsT0FSNWR4a2pXNHQ0ejh1Zm9rNkN1NjMyRTdMNzZCcmUxbl9sMVNM?oc=5",
+      "summary": "GDP迈过2000亿元后，珠海香洲下一个五年如何发力？ 搜狐网",
+      "publishedAt": "2026-12-26T14:48:13Z",
       "source": "搜狐网",
       "marketHint": "美股宏观"
     },
@@ -919,67 +623,59 @@
       "marketHint": "美股宏观"
     },
     {
-      "title": "从美联储到中东局势：2027年黄金、美元、原油的联动逻辑正在变化_期市动态 - 中金在线",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAycy10WEtIY25YM244NDdWUy1ZbWE2RS1WOFUwaWs5SnUwb1dFdGRINjc3QnMwbXI2ZEtUOEtGQ3NkdTRPQkgyRlVZRW56UHQtRFM2VHNVbmlFYlRXSm1GdjBYVzFZXzZCcndKNlRB?oc=5",
-      "summary": "从美联储到中东局势：2027年黄金、美元、原油的联动逻辑正在变化_期市动态 中金在线",
-      "publishedAt": "2026-12-26T00:34:02Z",
-      "source": "中金在线",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "今天，港股美股韩股休市 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2VRcDdraGpXUXVMd0dCclRkcjVJX3ZFeVBaRzU5VEVabXpNZWxHazAyeVVGQnVhNFg1R3dET3hiajhPM3V4RmNxRnpNbm5TY05nMThQcXhhbUhDMHNjSlVmdDl2QWVobzR2eG1TdVNnZWdTT1ppOERkMFhpNXRqaGplVQ?oc=5",
-      "summary": "今天，港股美股韩股休市 新浪网",
-      "publishedAt": "2026-12-26T04:13:18Z",
-      "source": "新浪网",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "美联储突传降息重磅黄金有望上涨 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzBFRVNHU1d3NFVOMHNuU25US0luQjR2S2pNYTkxaXZDejZTemFMdGF5QmpJSGpPbnBpY2xNNDFCMmRfNFB4XzFPcGlta280Q21wRmZfZWdyY0w0RmxRSWRVQld3Q0dfOHBTRnQya1RMMVFqcWJ0TlRJSVA0bEY5cWhKVVQ?oc=5",
-      "summary": "美联储突传降息重磅黄金有望上涨 新浪网",
-      "publishedAt": "2026-12-26T02:11:02Z",
-      "source": "新浪网",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！ - 富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGVocEdjQkVKS041dUlTdjY5ZDFlZVZURU9ucXVLU3RVNHM2azQ5eWFPeTh5ZVQwZU91cy1CUXdVakwyS2ZvT2NFcnJvVTdLQVNvMW5aUU53aV9FQXRYVU9NSWhZbGJsejgzakk2cnpSWUFzSHo1czUyV3JFVXdrUkdNM3B0NjhnaHlNRHB1MA?oc=5",
-      "summary": "AI一旦“熄火”美国经济会怎样？德银推演：GDP骤降，美联储或被迫降息100-150基点！ 富途牛牛",
-      "publishedAt": "2026-12-26T09:18:00Z",
-      "source": "富途牛牛",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "金价暴跌核心原因 美联储加息推高持有成本 - 中华网新闻",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YS2Q4OXQ3Q3oza3RUdHMtV1ZvbWROYzl4Z2d3REdIUmluMzJraGhRbDVfQUNsTm04cVBTN3Z0SU1nXy1pdXNSVXhjU25NSlpUd0lXb1FsYWlHeHh3SlM1X3lObHJyUnZwVDhIckFjSzE?oc=5",
-      "summary": "金价暴跌核心原因 美联储加息推高持有成本 中华网新闻",
-      "publishedAt": "2026-12-26T05:30:32Z",
-      "source": "中华网新闻",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "12月26日隔夜要闻：美股圣诞休市 汇市清淡交投 伊朗寻求摆脱对原油出口的依赖 - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnNZSDFWX05LdHF5RWhJREx3cjBsdGlyTkx1NWxJdzAwYmRNODVodk5Rdm40b2tFLTBLemtrdnBtdFJvRVJGUHp0ZWVwZHlnTUpnZnhDcVdoei0xSXptY18wVUhvX1lZaVFFVERCdnRNTTRyQTAtOGxvQXY1eE44ZlYwcjRYOENVQUxsZGdHY190RmUxU3ZCdGtraEo?oc=5",
-      "summary": "12月26日隔夜要闻：美股圣诞休市 汇市清淡交投 伊朗寻求摆脱对原油出口的依赖 新浪财经",
-      "publishedAt": "2026-12-25T22:18:57Z",
-      "source": "新浪财经",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "美国11月零售啤酒支出创剔除通胀后新高 - Vinetur",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ1ZTbE96Z05WRWVtODJsQXY1TFlkSnZjZFhtbGN6RlI0anNsblFTMFRYNjd2WldmellXTDBMRU9uUE50R19BbDA2bTk2QUJRN3FFTXNrLS12bXUtTF9zN0IxSG9wdFBHcGItMWhhUnl4WWdOdkNNUHRCOGxFQmpUaGNDUDk5cWQwdUY5T1lTdGxQWTBGaHhEWkY3bHVPdTQzT1hSajRKcGZJS01YMVhjLUdmUF8zQdIBuwFBVV95cUxNaXd3SER4b19XbWREWGZJbk5VbVJucndZV29ONnczSTZKTElBNl9RaEJKbWh4anBZQk4zLWp0LTVDcEttbXd6VGpxM1VjR2tYb2Fvb2pmUjN1b3NlYlRKdC1vNHlGWGNYa0w1Nzd2dXhuQmFNa0FXc1VwSDc4MXVTRzZvbDBtRlpGTWpCVEhzdDhLWktwT0NuaFFqOHFPTzRhVl9oSldSTU45SngwNzJlU1dueVhVMmVSbzJF?oc=5",
-      "summary": "美国11月零售啤酒支出创剔除通胀后新高 Vinetur",
-      "publishedAt": "2026-12-26T13:51:14Z",
-      "source": "Vinetur",
-      "marketHint": "美股宏观"
-    },
-    {
-      "title": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升 - 财联社",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBZnJlMUtGMXRUc05OaU1wNFJsb1lKTGlBRktHZlhpb3pOQ010ZFlpZWxMM25tSjktc0dIWWJQWGV5ekFrTVROcg?oc=5",
-      "summary": "黄金年内暴跌16%！华尔街齐声唱多：明年将迎新一轮飙升 财联社",
-      "publishedAt": "2026-12-26T00:19:00Z",
+      "title": "信号突变！美债死循环瓦解、看涨期权激增，转折点要来？ - 财联社",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBZRF93X2UxQ1NkczFEWExybWUwWXFZRUtBOUNiMkZvb2xqZ0VnWDd6WUw4blhxWmZMVV9pOEtUc0JadFdMSk9xbg?oc=5",
+      "summary": "信号突变！美债死循环瓦解、看涨期权激增，转折点要来？ 财联社",
+      "publishedAt": "2026-12-26T19:18:00Z",
       "source": "财联社",
+      "marketHint": "债券"
+    },
+    {
+      "title": "涉“内卷式”竞争，国泰海通遭交易商协会自律调查 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaC04WVFBRkx2VThBRXEyREtNcFViOG1hT2Y4N2pkWUNoZHc2TWVaYW5YTVMzWlNGOFRmNE9naC1xNlVGODB5Q1ZuRmNhVzVsTWYzT3ptMFZqeGxudEx6VHRSeXRUTXRrUGQwZ1h1NTFvUlItV1dYNWJxQVdFdVdpQVpxcXk3al95TjdoMA?oc=5",
+      "summary": "涉“内卷式”竞争，国泰海通遭交易商协会自律调查 21财经",
+      "publishedAt": "2026-12-26T10:25:53Z",
+      "source": "21财经",
+      "marketHint": "债券"
+    },
+    {
+      "title": "金价回落 利率预期与持有成本生变 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ONWFEd0h3LWxuZVU5Vm1tRjNFSEZva3VncmJDRkpGZFdGWFl6Zi1oTnlkOTk3RUhzY1JiUUxESWpDMlNTS3pCVzR4OXl6SlFCMnR4UHJYZzFLTXNXaGtfNWJOVVBYb2piWGpHY0V3RGV4RlU?oc=5",
+      "summary": "金价回落 利率预期与持有成本生变 新浪网",
+      "publishedAt": "2026-12-27T00:14:40Z",
+      "source": "新浪网",
+      "marketHint": "债券"
+    },
+    {
+      "title": "三论债市跨年行情 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPelNjbFB3cFppMEFwM3N4LUljSXF0cVBvRGpPQk5OTXBGYkVxaXdZZGtiTHU0TlhiRU05VDU4dFJZeWxYS1FzN1lqcmd5d3FJUWpFRDN2YnlST2lhdnlXWHBCVDh5NnMtOGJnaXd0QXY0WFM2OF94dldWcU5VUk5QV1l2VDJER1NTb2JxSQ?oc=5",
+      "summary": "三论债市跨年行情 搜狐网",
+      "publishedAt": "2026-12-26T10:23:08Z",
+      "source": "搜狐网",
+      "marketHint": "债券"
+    },
+    {
+      "title": "10年期美债收益率突破5%,创2022年以来最大年度涨幅 - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3dUV1NWNXZ4U0JHc0JIUjJnM3VjVE9GNUlMelI0amY0bktPdHpMdmswNGE5a0JKMjFnY1FQRkNJanNhc1Njd3o0RGVQLWlaWlFtNDRZOGRhTUVQRXo4WmpTQmVpQ0dsdUtzY3FjYlBfbm1oVklCY3ZFYUE5VkxIeFFLcXktc0ctdzVhMFFhS3dheTlKaVRXNVVpaUlSX3BJREg5VEhR?oc=5",
+      "summary": "10年期美债收益率突破5%,创2022年以来最大年度涨幅 CEO Economy",
+      "publishedAt": "2026-12-26T04:21:54Z",
+      "source": "CEO Economy",
+      "marketHint": "债券"
+    },
+    {
+      "title": "比特币，重回5万美元！ - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2pVSGotbmhNVjRIVFoxbUIxeDdXeVRWRkZhRkdXaG5NOU9KS0tuVVJzX2pKR29LT2ZMUGQydW5pb0NaQ25mYjFTZ3JNTWM5UTNFQmcxRjZNWTVnZHRxN0xGcGpIRzNrV1NtdnVjd3RYTDVHX3ZvcVMwTXBvdGtnS2MwY01UWkRDX3VvdA?oc=5",
+      "summary": "比特币，重回5万美元！ 21财经",
+      "publishedAt": "2026-12-26T10:10:00Z",
+      "source": "21财经",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "比特币跌破49000美元 狗狗币价格仅剩0.049美元 - 东方财富",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpMGg4cWtIZHQ4Wnk3MlNjcUNkdlV4cHVGYjdCYVJuVGpzZVJtSE8tbVJLTU5PZmxlX3ZGX0QyMTZidTZudkQzaUJHMHRLdmNqYjRVLWh3b1pWWkc2MDQtYw?oc=5",
+      "summary": "比特币跌破49000美元 狗狗币价格仅剩0.049美元 东方财富",
+      "publishedAt": "2026-12-26T23:48:45Z",
+      "source": "东方财富",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1007,19 +703,11 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "比特币跌破49000美元，狗狗币价格仅剩0.049美元 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1id0YyaENpQW5WQjcyRzNpaVhIQVJUckljWi1xanNSZWdTaGE0OEdPYU13NHlzVF9wZDR4RTAxNXp3eHd6bFFuYUp4NG4yY00zanNPcGVzTEdKT3hlNXFzekdjUDZ1Zw?oc=5",
-      "summary": "比特币跌破49000美元，狗狗币价格仅剩0.049美元 东方财富",
-      "publishedAt": "2026-12-26T06:00:52Z",
-      "source": "东方财富",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "比特币，重回5万美元 - 凤凰网财经",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FeW5Zcm45eWNHMExUcVQyeU9BSFlfd28ydEVremN1RDJCY1ZkQUtaMG5CSHVTbFVCa0R1T1lydGJOcWR4bEdFSmt0Ulk2UU03?oc=5",
-      "summary": "比特币，重回5万美元 凤凰网财经",
-      "publishedAt": "2026-12-26T09:49:42Z",
-      "source": "凤凰网财经",
+      "title": "自5500美元高位回落后 华尔街看好黄金明年收复失地 提供者 智通财经 - 英为财情 Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jSENhMHpnemllbWdldWtqUGU3Nmx5VlhqVVFPanhfUVBCU1JObkdLMXoyV05ybGlhSFdvMjd2aTF6QkNHY2pmYkl1a1dDNERrM2U3VVNMYzJFOE9kX1Zvb1dkc19oZlFIQnhTZ0MyeFU?oc=5",
+      "summary": "自5500美元高位回落后 华尔街看好黄金明年收复失地 提供者 智通财经 英为财情 Investing.com",
+      "publishedAt": "2026-12-27T00:44:00Z",
+      "source": "英为财情 Investing.com",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1028,30 +716,6 @@
       "summary": "属于阿拉尔的红色大片即将登陆CCTV6黄金时段- 中国日报网 China Daily",
       "publishedAt": "2026-12-26T05:29:36Z",
       "source": "China Daily",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "“在深圳东西丢不了”！价值30万元黄金被遗落车厢，深圳地铁多方接力“完璧归赵” - 21财经",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZy1HVEp1LU5tUktzaEZsUGJYQlZZYzJPMGppODNzS3NlRHV0Y2Z6WG1UdHpNYjVmTjEzYkM0VEhyOHBmMFJ0ZHowTXhtcHVFMG1XVDgybWMzX3djQ01sdFg1MTR5V2RXUndWZ0tpV3FncTA3enNURlYtWU12ZjNLQ3owT1J5X211NDhBRg?oc=5",
-      "summary": "“在深圳东西丢不了”！价值30万元黄金被遗落车厢，深圳地铁多方接力“完璧归赵” 21财经",
-      "publishedAt": "2026-12-26T12:46:00Z",
-      "source": "21财经",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "北京一官员不收现金收比特币 因受贿洗钱获刑11年 - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S2pJR216Q2hSTmMxUWFweW5ZSkZCQVJ2RURqMWZuN2RkNk04NDFQZHNHOHZOWk43eHJKWlJKZzRtWEQxZEw1aWRENFF0M1hnbThMWUx6UUhNR2RlYTZLeWUtbWhLWVpIalk4?oc=5",
-      "summary": "北京一官员不收现金收比特币 因受贿洗钱获刑11年 联合早报",
-      "publishedAt": "2026-12-26T12:41:00Z",
-      "source": "联合早报",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ - 汇通财经",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3RkM1S3JUTDlwU2hxUmVjVzdOcTkxSFRabDJHSXY0aEJNQTQ2MWJrQm1ITE1TQlhXc05SS0s1VVBUWHUtbFZsamZWSmd1a3NxYlhlLXpXcF9EWVE?oc=5",
-      "summary": "黄金周评：金价逼近一个月低位！美联储“鹰爪”压顶、美债收益率破5%，2027年大反弹还有戏吗？ 汇通财经",
-      "publishedAt": "2026-12-26T02:17:00Z",
-      "source": "汇通财经",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1071,27 +735,43 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "高端国货女装之禾试水黄金生意 - Jiemian.com",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZVEs4Zl9nVjFKcndoR2otSFJnV1ZnblhYM3JxaGlTckxTZW9hck9FUWtEdEJqR0hJUkcybkEySVZpcWpUckhmY0UzZ0prdUxlSDR6akwyMFI?oc=5",
-      "summary": "高端国货女装之禾试水黄金生意 Jiemian.com",
-      "publishedAt": "2026-12-26T01:10:42Z",
-      "source": "Jiemian.com",
+      "title": "国际油价暗盘急跌，WTI原油暗盘跌破81美元 - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMnBhaHV5bVRsQ2djYjVZUVlPZFdBQlV0RURpQW9FV2x1T0RRdEVKQlRZOHc0TzNZaFl1Q2VUWDJVR0tsVW9MalpRV1JJMm52Y3hvY01FRTlMcFUyakdNSlhUVFNpbHp4UmE4dU5RcnBRV1V1MDUwcHVVdWJ4WFE1UUhHaXg3aVFwLUljaw?oc=5",
+      "summary": "国际油价暗盘急跌，WTI原油暗盘跌破81美元 21财经",
+      "publishedAt": "2026-12-26T23:14:00Z",
+      "source": "21财经",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "考恩：比特币历史低点窗口1 月 14 日关闭_滚动新闻_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55Ni1QM1ZZOWtvMkVEclZ2WFZtZ1ZpTE80VUo0SjJ6Q2YySXBhNUFVV2VKWEpDWlc5S05wV2NIVnRjM1dGMFhUUVh0akdSdUVJSDNESlBwWU9sYUtJaTRCcw?oc=5",
-      "summary": "考恩：比特币历史低点窗口1 月 14 日关闭_滚动新闻_财经 证券之星",
-      "publishedAt": "2026-12-26T11:26:14Z",
-      "source": "证券之星",
+      "title": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱；法院认定构成受贿罪、洗钱罪，获刑11年，并处罚金130万元 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCTG9acXJJQnBaVnExR1Y1RmtMdThJVTBxNVFPV2hJM2Z0RFdHd29kQ3N1U0U5Y2ZmX2RKaVVfbEtUVjMxX3NYTDJ4b1lzYkNsU2RhaGpHWnA4QVFteThsWA?oc=5",
+      "summary": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱；法院认定构成受贿罪、洗钱罪，获刑11年，并处罚金130万元 ThePaper.cn",
+      "publishedAt": "2026-12-26T15:15:12Z",
+      "source": "ThePaper.cn",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "怀化市政府与中国黄金集团有限公司签署战略合作协议 - 新湖南",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KeXdCNlhwRkpnZllxeW9GN1dWNnB4Wk54VVpSckVRTDNCaldVTkxzakM0dXo4bFVkRE9rOU0zd1ZFeVQ4YlA5czlJMWhEUnNYcXJ6U3VFVEYxdHZtME5n?oc=5",
-      "summary": "怀化市政府与中国黄金集团有限公司签署战略合作协议 新湖南",
-      "publishedAt": "2026-12-26T08:40:08Z",
-      "source": "新湖南",
+      "title": "金价回落 利率预期与持有成本生变 - 新浪网",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ONWFEd0h3LWxuZVU5Vm1tRjNFSEZva3VncmJDRkpGZFdGWFl6Zi1oTnlkOTk3RUhzY1JiUUxESWpDMlNTS3pCVzR4OXl6SlFCMnR4UHJYZzFLTXNXaGtfNWJOVVBYb2piWGpHY0V3RGV4RlU?oc=5",
+      "summary": "金价回落 利率预期与持有成本生变 新浪网",
+      "publishedAt": "2026-12-27T00:14:40Z",
+      "source": "新浪网",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "“在深圳东西丢不了”！价值30万元黄金被遗落车厢，深圳地铁多方接力“完璧归赵” - 21财经",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZy1HVEp1LU5tUktzaEZsUGJYQlZZYzJPMGppODNzS3NlRHV0Y2Z6WG1UdHpNYjVmTjEzYkM0VEhyOHBmMFJ0ZHowTXhtcHVFMG1XVDgybWMzX3djQ01sdFg1MTR5V2RXUndWZ0tpV3FncTA3enNURlYtWU12ZjNLQ3owT1J5X211NDhBRg?oc=5",
+      "summary": "“在深圳东西丢不了”！价值30万元黄金被遗落车厢，深圳地铁多方接力“完璧归赵” 21财经",
+      "publishedAt": "2026-12-26T12:46:00Z",
+      "source": "21财经",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "6天前刚提2公斤金元宝变现156万元，女子又卖出2公斤黄金，检测十几分钟内金价下跌，每公斤少赚2000元；店员：绝非临时决策的普通变现者 - ThePaper.cn",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96Q0FYSkVDWm44djdEYUktazZTZHpZcGR1aFpmcnJrUy1OSGZqdGYtQW9uWDR1X1o1bXYyS0RURWh4eXF0MHFhRWN1V2sxWmNQa0p0VGZ6WHg5RXBUX1pLVw?oc=5",
+      "summary": "6天前刚提2公斤金元宝变现156万元，女子又卖出2公斤黄金，检测十几分钟内金价下跌，每公斤少赚2000元；店员：绝非临时决策的普通变现者 ThePaper.cn",
+      "publishedAt": "2026-12-27T00:38:16Z",
+      "source": "ThePaper.cn",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1103,91 +783,19 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "加密货币普涨，比特币接近5万美元 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14M2xrZDRWdWFEcHVla0tIZTFoaF9zcS0tV2JURjJaRUQ4dzQtUWRpWWZscm1KUXh0SmRKSHZJTUV1TjBfRjAwX1U1Yl9ZSHdiNzd6N0F2S3VwTUlzQlpqZkNVS0VvZw?oc=5",
-      "summary": "加密货币普涨，比特币接近5万美元 东方财富",
-      "publishedAt": "2026-12-26T02:11:43Z",
-      "source": "东方财富",
+      "title": "金戒指剪开，芯竟是灰的！团伙用假黄金抵押专骗典当行 - 京报网",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jVkFySl9SX2FZaHk3V1A0QzVNeWtENnA4emg1LTZaZkpjUzBYb1pZdE1HUkVleW5GZVBhSlZhdmctNDl0Wkd3bjBweDZSR1RmMHlIN3Itanc4WkhjWXN6TW5PM2JEcnBvb1J2M19ObjJHZw?oc=5",
+      "summary": "金戒指剪开，芯竟是灰的！团伙用假黄金抵押专骗典当行 京报网",
+      "publishedAt": "2026-12-27T01:41:00Z",
+      "source": "京报网",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱……最终因受贿罪、洗钱罪数罪并罚，获刑11年 - ThePaper.cn",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wOG5ZYkNvQWdLbFlwRVZKcTg5ZHp0MmpZbGRMMV83QjJ3WkppdXhrMFhHY1JMQWFyQ3dReUZQVU05VHk1LWRwbVFvbFcyZE5QeTdBRG5lWkRzeUNxUmlmTw?oc=5",
-      "summary": "北京某原副局长，不收现金收比特币，变卖套现700余万元，用来买房与还钱……最终因受贿罪、洗钱罪数罪并罚，获刑11年 ThePaper.cn",
-      "publishedAt": "2026-12-26T04:34:04Z",
-      "source": "ThePaper.cn",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "12月26日原油期货收盘上涨1.06%，报573.1元_综合资讯 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZDY1WjRoU01ya0JpZkNKdjEybjJlME8yeXVURkQ0RkNPU3VtU2M0TkdJSVpCNFI3RVZ2QUFVLVU0U2FfUXFiSU9zZHdzZlFEX0xNa3djamduekNHamF2Mld0SEc?oc=5",
-      "summary": "12月26日原油期货收盘上涨1.06%，报573.1元_综合资讯 证券之星",
-      "publishedAt": "2026-12-26T07:30:48Z",
+      "title": "中国黄金协会与三亚市政府签署战略合作协议 - 证券之星",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zckdtWTlpdFlIQzZ0WjdKNXZReHhNb0pxOVdZcEhmNkN0TjU5cVBjdDJYRmFPZk9YclJ6U0kzUUZodmF1b0NwazhnNVdIdC1Ubk5hOG5paE44dVhQeklDdnNB?oc=5",
+      "summary": "中国黄金协会与三亚市政府签署战略合作协议 证券之星",
+      "publishedAt": "2026-12-26T03:32:19Z",
       "source": "证券之星",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_全球市场_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpV2NKT3MtbUJZa1hHY19yN3hCTG1vVTRvR2djVEZGazNUWXZXbGdSYkxTdi1WZk9IZmdMTGE0dTk4Y3lZRmliVUowdjdnd2ZlN18wcGhoNUxSNDBlQTA1ag?oc=5",
-      "summary": "微策略(MSTR.US) 斥资 147 亿美元增持BTC，每股含金量反降8.7%_全球市场_财经 证券之星",
-      "publishedAt": "2026-12-26T11:25:55Z",
-      "source": "证券之星",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "中东突发：美军基地遭袭！数艘油轮触雷起火！原油暗盘 上涨！ - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fUW1tQjVhVWVoVWowWjN1OWl0eW9kcG92TzA5RjZzYVZQUGUxcGJlYVd2TDhwZ29FRXZMamJlZUtuNlAxNjRIYngtblJVQzhFMnRiOTVBZUZBVHE1UzlZQjhKTQ?oc=5",
-      "summary": "中东突发：美军基地遭袭！数艘油轮触雷起火！原油暗盘 上涨！ 东方财富",
-      "publishedAt": "2026-12-26T07:24:17Z",
-      "source": "东方财富",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "不收现金，收比特币，北京某原副局长套现700余万，构成受贿罪、“自洗钱”罪，最高法：利用虚拟货币洗钱的案件，数量和金额都在增长#一财情报局 （编辑：Stone） - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3pWdXNWRFEyNlM3RktBdmZsM0taM2ZOZEJPQ3h1TGpxZWVpMGVrby1IMVZZQVFiUmtXeW83QVZMNEw1bVl5QW1sZlNXV25oRWtEU2g1VURJSlRELWJUT0sxMy0tbklIaGJFMkV1ek0zRHhvVWFPRWp1ckx3VFhOR3Q0cEVTc2pS?oc=5",
-      "summary": "不收现金，收比特币，北京某原副局长套现700余万，构成受贿罪、“自洗钱”罪，最高法：利用虚拟货币洗钱的案件，数量和金额都在增长#一财情报局 （编辑：Stone） 搜狐网",
-      "publishedAt": "2026-12-26T16:14:29Z",
-      "source": "搜狐网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "比特币ETF周四净流入2.817亿美元，富达与贝莱德产品占98% - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NdHZtZnE4b2xwTjAwcVdfNWJmajRuemhXRF95c3R2WjRVcTBSZG4wYVIwWnkxQnZLYi03TDd1dGczTFJUalAzTXU2all2d0xGSnFVN0RyQVQxcEw3dmZhVA?oc=5",
-      "summary": "比特币ETF周四净流入2.817亿美元，富达与贝莱德产品占98% 证券之星",
-      "publishedAt": "2026-12-25T23:08:19Z",
-      "source": "证券之星",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "比特币，重回5万美元！ - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3BtX2FxZWVBcFRZc0pOTkh2YzA0d19FWVlsT1NBX3ltdzhhbTdBLUl6N2pxT3FkYXZGWm1EZ29sTzZJRE1JeUlkN0RIY3JBTU5mY1ptTEszMWFfVVdfTlZJem9ScWlzdFFfLXBjNzNrcVBWVzIwc0tlM2w5c3drNm5zNzlsU0NvMzg4TA?oc=5",
-      "summary": "比特币，重回5万美元！ 搜狐网",
-      "publishedAt": "2026-12-26T10:47:34Z",
-      "source": "搜狐网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "留学生购买600余克黄金欲“自证清白” 上海普陀警方迅速拦截避损 - 搜狐网",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGhqUVF0QkhJejQ0dkVMWGFxQno0VGlrYTZ4YXdHUGR5VE1HdnBrVTQzMlJZX3pGdm9jNWxZaEU0aDNGMF9yZW1kSkdudk5vbE9MWGZPbjNKUW0zU2hkc0UzU0hXZTFjWFRpNGFsaC12czhnQTRWckN2SnE3UGdFMXdwRW9aUFN4?oc=5",
-      "summary": "留学生购买600余克黄金欲“自证清白” 上海普陀警方迅速拦截避损 搜狐网",
-      "publishedAt": "2026-12-26T14:09:13Z",
-      "source": "搜狐网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "赤峰黄金：第四季度黄金产量目标约为3.5-4吨 - 东方财富",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zVnJjdVhPcGVRZkhWVzlYQ3JEc3RTSnFETjUwZ3UxMWpKdXpwb2ZHQ3p5TTB4WnZUMkMyQl91X2VnVGFjYjc0R3VEY3VhVEVGQzMwYWZCTDBJYms4TWlEb2VvZVYydw?oc=5",
-      "summary": "赤峰黄金：第四季度黄金产量目标约为3.5-4吨 东方财富",
-      "publishedAt": "2026-12-25T16:58:46Z",
-      "source": "东方财富",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "辣椒酱里竟藏着64克黄金！快递刚揽收，武汉洪山民警就赶到了 - 极目新闻",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vVlZENTR5TVNQdlJ1c3k5YjBwckFiVU5KZDRwNGJOeDdtdkVwOExnbGp1aFlOcTc3U3lhN19QQXp4OHZHeXh5M2tZTFByOUZCd1RLVTdUMVRNaFk?oc=5",
-      "summary": "辣椒酱里竟藏着64克黄金！快递刚揽收，武汉洪山民警就赶到了 极目新闻",
-      "publishedAt": "2026-12-26T09:56:03Z",
-      "source": "极目新闻",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1199,35 +807,27 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "盛达资源12月25日回应黄金概念话题：拟收购方鑫黄金矿业不低于58%股权_公司新闻 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94NDllNGZMaVZIc0U2WHZKM0h6eWtqLXktUFlYRmFpY1NzNUVqQ1ZOa09STHhpN2V0cnp1d1B0RFJHWXFmT3c0QlhnSjJiaXlpeWV1VEFWZ2g3WHJpQ0lZMmR3?oc=5",
-      "summary": "盛达资源12月25日回应黄金概念话题：拟收购方鑫黄金矿业不低于58%股权_公司新闻 证券之星",
-      "publishedAt": "2026-12-25T23:03:46Z",
-      "source": "证券之星",
+      "title": "黄金或跌出13年来最大跌幅 金价大幅回落引发关注 - 中华网新闻",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92VWg5LVNlMTJqLXR2d1NoTkp5ZlVIQVFMajExVE9UZ1h6VVhPQWQ1YTZCR0JUd1RuUk4tNUZrVFdPMThaN2REM2pKVjZuaG80Y0tfVDlSZC1oVjRZYnhHOTVWTE42d2o2TFY1dU1fYk8?oc=5",
+      "summary": "黄金或跌出13年来最大跌幅 金价大幅回落引发关注 中华网新闻",
+      "publishedAt": "2026-12-27T02:11:29Z",
+      "source": "中华网新闻",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "金价今年跌超16% 明年或将怎么走？ - 新浪财经",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb0xIXzZ2RWJ3d1RXTzREcDhVQ2FtU2pNVlhGLXJSQlBTbk9naGZrUTRja0R0aUhPY1ZyMWV2VWhMUDJMZGNjNDdpYU1lSmFxMUhzTHhnY3E2WEdncFA0UnlkOFY3Yl8tdW5vYXFSVFBlRHdOUTNBR29zRUhFUDExRTlCQnhEbWU1andF?oc=5",
-      "summary": "金价今年跌超16% 明年或将怎么走？ 新浪财经",
-      "publishedAt": "2026-12-25T23:55:04Z",
-      "source": "新浪财经",
+      "title": "2026年黄金市场走出意外曲线 定价逻辑大转变 - 中华网新闻",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzeEIydjlhMDNhUmtQNUc0MXdNZnBlM2pNM3RMTTJGM1ZkLTFoelgxZEVnVDZJQWVSaWtJMG1xam5XbUx2Wm9pb25Vc1k2M3ZOSFU1emZQeWgzREFQajREOEViWUh0elRRaEhSanpHTTQ?oc=5",
+      "summary": "2026年黄金市场走出意外曲线 定价逻辑大转变 中华网新闻",
+      "publishedAt": "2026-12-27T00:18:52Z",
+      "source": "中华网新闻",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "中国黄金协会与三亚市政府签署战略合作协议 - 36Kr",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XNFM5MkcyOVcyekNoU0daMVRvZUcyQmNvcFdwbTFzdXUyMWRreEItMDNQX1NlVUt1T3BGZnB5N3JGcC1TMmtqd1ZSYzlab3hPTTgyQ195aDI?oc=5",
-      "summary": "中国黄金协会与三亚市政府签署战略合作协议 36Kr",
-      "publishedAt": "2026-12-26T07:52:39Z",
-      "source": "36Kr",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Coinbase(COIN.US) 遭窃8000 万美元，BTC 回撤至4.9 万美元_全球市场_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjcU4yZVZIVE5WNFRQQW1nVGN6QlVHSFk1NDBPTjk5enR1QkZmdXlnRWVoMTlPbFlxeTl0TFUzLWlNNkptbGEtbHU4MmhhTGlORXhJUUdJSVZEcnZmQmU1Tg?oc=5",
-      "summary": "Coinbase(COIN.US) 遭窃8000 万美元，BTC 回撤至4.9 万美元_全球市场_财经 证券之星",
-      "publishedAt": "2026-12-26T01:57:18Z",
-      "source": "证券之星",
+      "title": "回顾11年走势：比特币“圣诞涨势”之说多半只是传说 - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHZZY3VWdmJYOXI0eVBwUFdybXNTNnNjbkw1WkhBS0ozOHRLd0daVTY3WTVLZTYzcWZseGktcDU3WWxLTGdzblFrR3RMZ0FGTTRWYXNnR3dvSGVqdFdJVzlPYmtxRUViTEFNdHBCZ25TcDVGRHNDdkpCaGd3QkZkN0oxa2FXME9sUnRYQjVRdGFNRUl0eTFjcjZ3cl9Ea0lLRTEwdzFJX3ZhYWRsb0pIWTN4UUp6bVZBb2NUSQ?oc=5",
+      "summary": "回顾11年走势：比特币“圣诞涨势”之说多半只是传说 CoinDesk",
+      "publishedAt": "2026-12-26T17:30:00Z",
+      "source": "CoinDesk",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1239,75 +839,11 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "海底捞向近万名员工发放总额近1900万元黄金奖励 - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wSHZxVlRObVdtcWQyNjVqNnJyX21fZGtOeFIxT3BnMmwzT0ZObmwtak1nU0ZXaHQtWktHTExneU5OYWJPQ2tINlFGSXVMdmFDdGdmWU82M29rMFZuQjB1MVJfMl9iN2htNmdxYVN5Yw?oc=5",
-      "summary": "海底捞向近万名员工发放总额近1900万元黄金奖励 联合早报",
-      "publishedAt": "2026-12-26T02:36:04Z",
-      "source": "联合早报",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "国元证券沈和付：深耕“黄金赛道” 打造一流产业投资银行 - 同花顺财经",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PZ1NTeWlVMHhrS0RBMkpST3NaTFNrdHVSa0xWR2gxVmp3T01RTDR5S1pGNThMeDllWlZfUXNzN1o0Mkw3RE9vWkZ2cVZZTVZwYVA3MjZ0aTVMMkFoSVFadQ?oc=5",
-      "summary": "国元证券沈和付：深耕“黄金赛道” 打造一流产业投资银行 同花顺财经",
-      "publishedAt": "2026-12-26T00:42:19Z",
-      "source": "同花顺财经",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "温州苍南：在168黄金海岸，与山海撞个满怀 - 温州新闻网",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zXzM3U2ZXbG1PMWdHMTlHdTllU1JYUE92RHRfdllLTC1OUlZKUC10ektoN0dnY0hyR1ZfQkZxbUZuZm5zYnhyNV92LS04enVPZ3lpcDZkM1VwQXBNbnAxMWNHOXBRZw?oc=5",
-      "summary": "温州苍南：在168黄金海岸，与山海撞个满怀 温州新闻网",
-      "publishedAt": "2026-12-26T02:41:00Z",
-      "source": "温州新闻网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "Hayes 预警 AI 泡沫破裂：BTC 反弹至9 万美元后迎2008 式崩盘_滚动新闻_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zV0JILVZ2MmUxZ3hZc1oya3RTamRSNmdJbGhrcnpiR1VZMExha0lWbWhvdzhvOTU0YkJGNDFzZVJra0dvSFNyTE9Cc2hhRHhhRHVtRHJwcVJGazZBal9oaA?oc=5",
-      "summary": "Hayes 预警 AI 泡沫破裂：BTC 反弹至9 万美元后迎2008 式崩盘_滚动新闻_财经 证券之星",
-      "publishedAt": "2026-12-26T11:26:43Z",
-      "source": "证券之星",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "广州黄金回收「三清一锁」落地：克重清纯度清结算清、全程留痕解析 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1VsbDFxT2hkc3VfVUJjWDlDSnVJczBhbElRdmJIMDlhMU1naHVNUjBrSEswR3haT0xGb2g3T2UybDdtUjdyOG10Q0hGc1VPYV9XZ3lnNi14dDBzWWd3UndMQU1kQXBxdHlUYlF3T1pzU3pNMHNKaHQxZE9kWkJlOQ?oc=5",
-      "summary": "广州黄金回收「三清一锁」落地：克重清纯度清结算清、全程留痕解析 新浪网",
-      "publishedAt": "2026-12-26T02:41:05Z",
-      "source": "新浪网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "562 万 BTC 面临量子威胁，289 个地址集中27% 风险敞口_滚动新闻_财经 - 证券之星",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52dVR2SmNGSDNZTFhVUG5UOFdEbHdSTDFoUkdHWTgxYzB3Z1dHQWRMaG9zV1dCVlYyQ2FvdDFzSUdVSENDRVNtNXdKTERHZlVDRmdpZy13bkZmUXRWWHNhNA?oc=5",
-      "summary": "562 万 BTC 面临量子威胁，289 个地址集中27% 风险敞口_滚动新闻_财经 证券之星",
-      "publishedAt": "2026-12-26T11:25:58Z",
-      "source": "证券之星",
-      "marketHint": "加密商品外汇"
-    },
-    {
       "title": "国内避暑露营去哪好？16-25℃黄金温区3类人群闭眼选+FAQ - 新浪网",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdkxKVXFpcE83Qm9EaE8ySGxidmphZ1d6THNjSTRISnJESi0ycWpscHozdzFVLVVGVWVJdEZRa1Y4N0pHYk8zSnd6Um9jV3BSTkNoOTNYa2JnNG55aEotaUxrZTEyQTBLcEhUMmNxMDFBUQ?oc=5",
       "summary": "国内避暑露营去哪好？16-25℃黄金温区3类人群闭眼选+FAQ 新浪网",
       "publishedAt": "2026-12-26T04:41:22Z",
       "source": "新浪网",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "山东黄金官宣：山东人，找到一座大型金矿 - 凤凰网山东",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfNGRCWHdsZ2sydGVJTkF1QTZtdGRQLUVvbkhFQmZWMDYxVjN2dTdVY3JTMHpMNzM4NVlZeU5rSmt1VVNFdTZENmV3?oc=5",
-      "summary": "山东黄金官宣：山东人，找到一座大型金矿 凤凰网山东",
-      "publishedAt": "2026-12-25T23:44:36Z",
-      "source": "凤凰网山东",
-      "marketHint": "加密商品外汇"
-    },
-    {
-      "title": "华尔街押注黄金明年反弹 加息周期料将见顶 - 中华网新闻",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vMEtHd3JlRTVFV3BnWnNZWHQzYnRNVEtHMUsxWmJQSWdQNTJ2ZVdnSlY2YlZ0NVBjY3pqMHVzOHhqTHFtZ0hpMXFnNEN5cS1yTElxcGlyQnl5UUlrdlFLQ1JtMG8tT2dDRTNaTTl6d28?oc=5",
-      "summary": "华尔街押注黄金明年反弹 加息周期料将见顶 中华网新闻",
-      "publishedAt": "2026-12-26T12:41:07Z",
-      "source": "中华网新闻",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1319,11 +855,11 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "美联储突传降息重磅黄金有望上涨 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUzBFRVNHU1d3NFVOMHNuU25US0luQjR2S2pNYTkxaXZDejZTemFMdGF5QmpJSGpPbnBpY2xNNDFCMmRfNFB4XzFPcGlta280Q21wRmZfZWdyY0w0RmxRSWRVQld3Q0dfOHBTRnQya1RMMVFqcWJ0TlRJSVA0bEY5cWhKVVQ?oc=5",
-      "summary": "美联储突传降息重磅黄金有望上涨 新浪网",
-      "publishedAt": "2026-12-26T02:11:02Z",
-      "source": "新浪网",
+      "title": "男子胃中藏3.2斤黄金过境被拦，现场拉出 - 搜狐网",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNME5iOTNPZFduamlzcFdFNVBySkNUQjRnTV9zNlp5TElzNnJldE45UlRZd2htZjFHcFZGcFRHN1V2c29qRVlsNHM1UVhWdTNoZW9JNHk3bkU4cDNBQ2lsaWNTZ0tod0Vkb3lSRFE4c0RGb2RmZDdwcGhDMkgxYzBha1NBWmt1XzdfaWJoYg?oc=5",
+      "summary": "男子胃中藏3.2斤黄金过境被拦，现场拉出 搜狐网",
+      "publishedAt": "2026-12-26T17:33:40Z",
+      "source": "搜狐网",
       "marketHint": "加密商品外汇"
     },
     {
@@ -1335,84 +871,556 @@
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "260克黄金险被骗走 民警劝阻老人避免损失20多万元 - 央视网",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDJYb3M1X2lGeFRiUlNERUp5YWl2dzNfNFgzSFR4MjlOVUM0YTB6QTFlZGhTdXhDbnFpck5Bbm9GTzRjeVdRc1JkU3h6Q3BISkFtUVNJUEkycXV0NkdOcmRNa2NxQm1iOHd2ZmZBaUJmWDZvY2JBV2tCaHFtMUt6YTdtQ0FUNDJMbXBxcnR4bzZ2NmdrbTZVUU1WcUZlNDdVT21Ta0tpSDlHMzg2YVE?oc=5",
-      "summary": "260克黄金险被骗走 民警劝阻老人避免损失20多万元 央视网",
-      "publishedAt": "2026-12-25T18:07:07Z",
-      "source": "央视网",
+      "title": "The Safe Deposit Box, the Home Safe or the Depository: Where Retirees Keep Gold and What Each Risks",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/the-safe-deposit-box-the-home-safe-or-the-depository-where-retirees-keep-gold-and-what-each-risks/?.tsrc=rss",
+      "summary": "Your gold sits behind a vault door, under a bolted floor, or in a commercial warehouse, but a loss may still land on you. Before you trust any of the three, check what the fine print actually covers.",
+      "publishedAt": "2026-12-26T15:00:54Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "丁禹兮刷卡送粉丝黄金 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BeDBEajBtYWVDeEJYeU1KZXlMeTh0Q21SdkZFM0swQ2dIeE5xY1NtdU5LRUp5YlByRjF4RHVaOEt2RTFUWXdiN0FNY0ZSYlpKWVdkd0dYWVNXMk9nMlBvd0ExMGRTeE1hYkNPX29ISFQ5NWc?oc=5",
-      "summary": "丁禹兮刷卡送粉丝黄金 新浪网",
-      "publishedAt": "2026-12-26T01:49:01Z",
-      "source": "新浪网",
+      "title": "Global Dividends Are Paying Off for This Top Janus Henderson Fund",
+      "link": "https://www.kiplinger.com/investing/mutual-funds/global-dividends-are-paying-off-for-this-top-janus-henderson-fund?.tsrc=rss",
+      "summary": "A focus on high-quality foreign dividend stocks has helped Janus Henderson Global Equity Income, one of our favorite mutual funds, outperform.",
+      "publishedAt": "2026-12-26T14:30:00Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "梓渝1天解锁3首黄金单曲 - 新浪网",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWU1lmMk1KM2pYb2ZqclB4OEYtS241NUpVY0l2RUpuVEtUMjlMWmp3eUxRS3NzTHB1WjFGcU9FN09NZ2Z1YllkVzc5QjBfdzBxUGxjQm05aE5odktXNW5CNnlCM2FtY1piYU85ajJrMjE?oc=5",
-      "summary": "梓渝1天解锁3首黄金单曲 新浪网",
-      "publishedAt": "2026-12-26T04:01:29Z",
-      "source": "新浪网",
+      "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens",
+      "link": "http://www.intellinews.com/gulf-war-lifts-russia-china-trade-33-4-to-271-8bn-in-11m26-as-moscows-reliance-on-beijing-deepens/?.tsrc=rss",
+      "summary": "Russia's trade with China rose 33. 4% y/y to $271.",
+      "publishedAt": "2026-12-26T13:51:23Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "新疆腾龙岭金矿探获27.4吨黄金跃升为大型矿床 - DoNews",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04MzRkMHhzWm1KYkR0WVExMW53WDNtcC1YX1pOMGgxNHhNZGtNbXduanA3RWJtZ3RzMEVGeC05S01HUDRYOFR4TnFILTNlZE1Mbnhmc1BmdWNRbUpnTnc?oc=5",
-      "summary": "新疆腾龙岭金矿探获27.4吨黄金跃升为大型矿床 DoNews",
-      "publishedAt": "2026-12-26T11:05:28Z",
-      "source": "DoNews",
+      "title": "Iran can cover state payroll without oil, but broader spending gap points to money printing - FDD",
+      "link": "http://www.intellinews.com/iran-can-cover-state-payroll-without-oil-but-broader-spending-gap-points-to-money-printing-fdd/?.tsrc=rss",
+      "summary": "IntelliNews summary: Salaries and pensions cost IRR2,340 trillion ($808mn) a month, 45% of the general budget; taxes and customs still cover them. After payroll and debt, revenues and bond sales cover only 28% of planned spending elsewhere.",
+      "publishedAt": "2026-12-26T13:06:37Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "$黄金/美元 (XAUUSD.CFD)$ - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRU9LdDRQam8wR2gzZzAxZVZ4VkRTUmlhNHRyaFNuQmtpYVdqalhfYnctM2JmUkVYWVowOGoxYkJPUXNWbGx1OWRKcVVOa3ZjclE3RnNoZktmd29Wa0k5RlFCbHJabFYteGl3ZVVibFJ3dEtlLUxHMnBQNDBudGZoVzlJQQ?oc=5",
-      "summary": "$黄金/美元 (XAUUSD.CFD)$ Moomoo",
-      "publishedAt": "2026-12-26T10:03:08Z",
-      "source": "Moomoo",
+      "title": "Royal Gold (RGLD) Stock May Be Reasonably Priced As Royalty Deal Expands Exposure",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/royal-gold-rgld-stock-may-020651145.html?.tsrc=rss",
+      "summary": "Royal Gold has delivered strong share price gains in recent years, which naturally raises the question of whether the current valuation is fully backed by the cash the business can generate. With the stock around US$260, the key issue for you is how that price lines up with the company’s future cash flows. Over the past 5 years, Royal Gold has delivered a share price return of 161.8%, which puts a",
+      "publishedAt": "2026-12-27T02:06:51Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "用于抓捕比特币罪犯的AI模型：理论表现远胜于实际效果 - 富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMndObDhGdWNKcTBON25WckJUX1J4c3FjaGhuZktZOVlVTENFWXdZMEZURTJ0RWtRdWZLSkdIT0cyeWYyUFBKQy1BWDBtOGVmY0RtNjh1RnVBOWhIRmI2emR4dUdPRVBVZ2pQa28zdUpNU3o1X1M4N2ZsT2lkZnlwellyZjVZbTBhNWFwbXZDODE1a3Y1UmdoSWNUMlhObDg?oc=5",
-      "summary": "用于抓捕比特币罪犯的AI模型：理论表现远胜于实际效果 富途牛牛",
-      "publishedAt": "2026-12-26T12:42:43Z",
-      "source": "富途牛牛",
+      "title": "What Investors Got Wrong About Gold Royalty (GROY) Before The Drop",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-got-wrong-gold-royalty-230741758.html?.tsrc=rss",
+      "summary": "Gold Royalty just put up record revenue, cash flow, and earnings, yet shareholders who stayed the course did not see that strength show up in their portfolios. For Gold Royalty shareholders, the loss over the past year was 36.6%, including dividends. If you had been weighing those bullish and bearish analyst narratives in December 2025, what in the public record might have hinted that business mom",
+      "publishedAt": "2026-12-26T23:07:41Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "彭博分析师：比特币兑黄金比率2027年或跌破10倍 - 富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX05rV3d5eVJNM0xjOU5wYjhsN1VKZHBRbW50VkVyenJQSXlKek94ZXRVLW5lczBXNmowTjgxVWRRT3lOaE1RX2h6aWNrX3M5em9QaGcxWWUxcVVXV1pqS0xremRNR2FlYnFneVdEdk9YTGVoZ2duV011NkZKRUx2RVA2UHVkTU1CanQ5Z2duOGxuT051TkZuS1A0LTRaMHJ0?oc=5",
-      "summary": "彭博分析师：比特币兑黄金比率2027年或跌破10倍 富途牛牛",
-      "publishedAt": "2026-12-26T15:00:42Z",
-      "source": "富途牛牛",
+      "title": "Better High-Yield Dividend Stock: Murphy Oil vs. Kraft Heinz",
+      "link": "https://www.tikr.com/blog/better-high-yield-dividend-stock-murphy-oil-vs-kraft-heinz?ref=yahoofinancedividend&tlnk=yf-261226-8wwjmhx9&.tsrc=rss",
+      "summary": "Key TakeawaysKraft Heinz yields 6. 5% and Murphy Oil yields 4.",
+      "publishedAt": "2026-12-26T18:20:15Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "比特币社区围绕独立secp256k1交易限制产生争议，Adam Back称两者无可比性 - 富途牛牛",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlE1UW4tbXlwQUd0TXlKNWlULWZmbTBnSExubU1VS3BmT2lzVndpUk5JTkwyNHpycHJsQUZKVlp4cG55YkY3aFRjUHdKNzFnZ1JZRm5iN2RQUWVsTHo2aHVhVkpldGJQdzlYQUxaWVp0SF91NkFzUC0waGxUVG1NWGRnWjI1aVhwMUtVSXN1NzBaUFpWTHh2cm5paFpKbUFjRWhjcW5TUENDMDdoRGlOLWhEWkN4X1pvQUpV?oc=5",
-      "summary": "比特币社区围绕独立secp256k1交易限制产生争议，Adam Back称两者无可比性 富途牛牛",
-      "publishedAt": "2026-12-26T14:14:03Z",
-      "source": "富途牛牛",
+      "title": "Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/26/enbridge-vs-occidental-petroleum-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "summary": "Enbridge's liquids pipelines handle approximately 70% of deliveries via the sprawling Canadian Mainline system.",
+      "publishedAt": "2026-12-26T15:40:45Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "女子一周内累计变现4公斤黄金 金价波动影响收益 - 中华网新闻",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVYXh3R1VSWm9GVnFVVGpDNFlqcjBqUFEwVlNpOC1rRDYtSU5xLVE3R1lJaFRLaXY2QzRxQkhVRFJBNWRGbVpFckx5MXQ3UnlCQzlueGs3Q0JEVWQxWEhZNk9tOTFZQlQwYW9rQU1ZQ04?oc=5",
-      "summary": "女子一周内累计变现4公斤黄金 金价波动影响收益 中华网新闻",
-      "publishedAt": "2026-12-26T03:06:03Z",
-      "source": "中华网新闻",
+      "title": "Resource Growth Might Change The Case For Investing In Capricorn Metals (ASX:CMM)",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/growth-might-change-case-investing-140621094.html?.tsrc=rss",
+      "summary": "Capricorn Metals reported a larger Mineral Resource at the Mt Gibson Gold Project, now 6.93 million ounces, and moved to acquire the Shine Project infrastructure and mineral rights package for A$15 million plus an additional tenement valued at A$160,000 via cash and shares. The removal of iron ore rights constraints at Shine, together with access to a water licence and accommodation village, gives",
+      "publishedAt": "2026-12-26T14:06:21Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
     },
     {
-      "title": "【直播】黄金大奖赛星光之夜，左神XDD天赋回归，登场首战吃大鸡。 - 虎扑体育网",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yb1B4d0hvbVRHSXg5UjlFSDlIaEZiMmtYQ0NQV1YzTGRGZXE5OFkySEQ5aEpqTndTc0pISkw4MGNERWJIY3BrbnFVWHFwZw?oc=5",
-      "summary": "【直播】黄金大奖赛星光之夜，左神XDD天赋回归，登场首战吃大鸡。 虎扑体育网",
-      "publishedAt": "2026-12-26T15:20:19Z",
-      "source": "虎扑体育网",
+      "title": "Chevron vs. Enbridge: Which Energy Stock Is a Better Buy for 2027?",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/26/chevron-vs-enbridge-which-energy-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "summary": "Chevron's Hess deal and Enbridge's regulated pipelines pull in opposite directions, and the valuation gap may settle which one fits your plans.",
+      "publishedAt": "2026-12-26T19:20:02Z",
+      "source": "Yahoo Finance",
       "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/?.tsrc=rss",
+      "summary": "Bitcoin's return above $50,000 and a surge in ETF inflows offer fresh signs of stability, although lingering investor caution could test the market's recovery heading into 2027.",
+      "publishedAt": "2026-12-26T22:16:03Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
+      "link": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "summary": "Hyperliquid heads into 2027 with OpenAI trading, rising HYPE ETF inflows and $85 million in buybacks as the altcoin outperforms Bitcoin.",
+      "publishedAt": "2026-12-26T19:02:09Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "China plans another drastic Bitcoin move after 5 years",
+      "link": "https://www.thestreet.com/crypto/markets/china-plans-another-drastic-bitcoin-move-after-5-years?.tsrc=rss",
+      "summary": "China proposes expanding the definition of crypto mining activities.",
+      "publishedAt": "2026-12-26T18:15:00Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/has-holding-ethereum-instead-of-bitcoin-been-worth-the-extra-risk/?.tsrc=rss",
+      "summary": "Ethereum crushed Bitcoin in the last two halving cycles, yet the years since tell a very different story. Comparing returns, volatility, and brutal drawdowns reveals when the bolder bet paid off and when it quietly punished holders.",
+      "publishedAt": "2026-12-26T18:07:10Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below?.tsrc=rss",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+      "publishedAt": "2026-12-26T17:01:03Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Analysts See 69% Upside for Coinbase Stock by 2027",
+      "link": "https://247wallst.com/investing/2026/12/26/analysts-see-69-upside-for-coinbase-stock-by-2027/?.tsrc=rss",
+      "summary": "Coinbase's co-founder insists the facts on the ground look better than the numbers show, yet the stock has been cut in half this year. What would it take for shares to double, and can new businesses beyond trading deliver?",
+      "publishedAt": "2026-12-26T16:33:41Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit",
+      "link": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/?.tsrc=rss",
+      "summary": "US spot bitcoin exchange-traded funds (ETFs) are set to end 2026 with their first calendar year of net outflows. Investors pulled a net $7.45 billion from the funds this year through Thursday, December 24, according to Farside Investors data.The funds took in $35.25 billion in 2024, their launch year, and ...",
+      "publishedAt": "2026-12-26T16:29:50Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/how-reliable-is-bitcoin-options-max-pain-for-predicting-btcs-price/?.tsrc=rss",
+      "summary": "Traders fixated on one number before Bitcoin's Christmas options expiry, a level they treat like a magnet for price. Forty-nine minutes before the deadline, the market and that number pointed in very different directions. Which one deserved your trust?",
+      "publishedAt": "2026-12-26T16:03:43Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "XRP Price Prediction for January 2027",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/xrp-price-prediction-for-january-2027/?.tsrc=rss",
+      "summary": "XRP has bled nearly half its value in three months, yet buyers keep defending one stubborn support line. Three January scenarios, a shaky ETF picture, and a Ripple vote shape which way the coin breaks next.",
+      "publishedAt": "2026-12-26T15:39:43Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/26/bitcoins-support-near-50000-what-could-break-it-and-what-could-sustain-it/?.tsrc=rss",
+      "summary": "Bitcoin touched $50,000 on Christmas and then lost it, even as ETF money returned and record short bets piled up. Thin holiday trading could decide whether buyers finally defend that line or hand it back.",
+      "publishedAt": "2026-12-26T15:20:02Z",
+      "source": "Yahoo Finance",
+      "marketHint": "加密商品外汇"
+    },
+    {
+      "title": "云南玉溪市峨山县发生3.3级地震 震源深度10千米",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【云南玉溪市峨山县发生3.3级地震 震源深度10千米】中国地震台网正式测定：12月27日10时26分在云南玉溪市峨山县（北纬24.19度，东经102.39度）发生3.3级地震，震源深度10千米。",
+      "publishedAt": "2026-12-27T10:33:25Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "湖北足协就伪造赛事公文报案",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【湖北足协就伪造赛事公文报案】湖北省足球协会12月26日发布声明：近日，我协会发现网传一份标注为《第四届中国青少年足球联赛男子甲组（湖北赛区）预赛暨湖北省足球协会青少年男子足球联赛男子甲组比赛补充通知》的文件。该文件称上述赛事将于2027年1月24日至31日在宜昌市体育中心举行，并载明报到安排、食宿费用、接站标准及赛前联席会等事项，落款处加盖有仿冒我协会及湖北省体育局足球运动管理中心印章。",
+      "publishedAt": "2026-12-27T10:33:25Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【特斯拉-SpaceX合并谈判重启有望？分析师预期新年前后或有消息】特斯拉股票本周上涨9%，引燃了市场对该公司与SpaceX重启合并谈判的希望。未来基金管理合伙人Gary Black表示，目前特斯拉与SpaceX的转换比率约为2.5倍，而他认为3倍将会是两家公司达成交易的合理水平，代表着SpaceX以20%的溢价换股特斯拉股票。Black因此乐观预期市场可能在新年前后看到交易谈判重启。",
+      "publishedAt": "2026-12-27T10:29:17Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "日本北海道凌晨发生火灾5栋建筑着火，5人失联",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【日本北海道凌晨发生火灾5栋建筑着火，5人失联】日本北海道岩内町12月27日凌晨发生火灾，5栋建筑着火，目前有5人失联。",
+      "publishedAt": "2026-12-27T10:15:06Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【中信建投：固态电池政策脉络逐步清晰，预计2027年上半年规模化全固态产线有望启动设备招标】中信建投研报指出，2026年下半年固态电池政策脉络逐步清晰，术语分类、电解质标准、产业规划和安全规范共同构建产业化制度基础。预计2027年上半年规模化全固态产线有望启动设备招标，同时工信部专项期末测试及模组、PACK抽查有望启动，下半年头部企业有望启动小批量车规级交付，eVTOL等场景也有望实现全固态上机测试。",
+      "publishedAt": "2026-12-27T10:13:00Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "国家统计局：1—11月汽车制造业利润同比下降28.5%",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【国家统计局：1—11月汽车制造业利润同比下降28.5%】据国家统计局，1—11月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%，化学原料和化学制品制造业增长47.2%，石油和天然气开采业增长24.3%，纺织业增长3.8%，通用设备制造业增长3.3%，石油、煤炭及其他燃料加工业由亏转盈汽车制造业下降28.5%，非金属矿物制品业下降44.5%。",
+      "publishedAt": "2026-12-27T10:04:43Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【“超额”神话褪色 量化私募“逆风局”怎么打？】回顾2026年，量化私募走过一条陡峭的“分水岭”。上半年，在市场行情推动下，指增产品一度享受规模与收益的双重扩张；下半年，两轮调整接连来袭，超额收益明显回吐。数据显示，截至12月18日，中证500指增管理人累计超额表现较好的在7%—8%之间，部分管理人则出现5%—7%的负超额；中证1000指增的分化更加明显，头部管理人累计超额达到12%—15%，部分管理人则仍处于负超额状态。",
+      "publishedAt": "2026-12-27T09:42:45Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "国家统计局：算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【国家统计局：算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍】国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。其中提到，新动能持续成长壮大。算力驱动推高光纤光缆行业景气度，带动光纤制造、光缆制造行业利润分别增长6.6倍和1.7倍。医疗领域高质量发展带动行业利润增长较快，口腔科用设备及器具制造、化学药品原料药制造、卫生材料及医药用品制造行业利润分别增长44.2%、16.7%、13.5%。",
+      "publishedAt": "2026-12-27T09:41:36Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "国家统计局：1—11月份 有色金属矿、有色行业利润同比分别增长55.6%、62.4%",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【国家统计局：1—11月份 有色金属矿、有色行业利润同比分别增长55.6%、62.4%】国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据。国家统计局表示，有色、石化产业链行业利润增长较快。1—11月份，新能源和人工智能等新兴产业刚性需求增长较快，带动有色金属矿、有色行业利润同比分别增长55.6%、62.4%，合计拉动规模以上工业企业利润增长4.1个百分点。",
+      "publishedAt": "2026-12-27T09:38:16Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "涨价、爆单！这一行业月薪过万 急缺人",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【涨价、爆单！这一行业月薪过万 急缺人】随着元旦、春节临近，家政市场迎来一年中的旺季。预约订单持续增长，不少家政公司通过涨时薪、加强跨省劳务协作等方式，保障节前用工稳定。家政员介绍，平常一个月能收入1万元左右，春节期间可以拿到约一万五千元。与此同时，“95后”“00后”逐渐成为消费主力，家政服务需求更加细化、个性化，行业也在培训和标准化中加速升级。",
+      "publishedAt": "2026-12-27T09:36:15Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【国家统计局：1—11月份规模以上工业企业利润同比增长14.8%】国家统计局公布，1—11月份，全国工业生产平稳，新动能加快成长壮大，规模以上工业企业利润同比增长14.8%。从三大门类看，采矿业利润增长38.3%，制造业利润增长16.4%，电力、热力、燃气及水生产和供应业利润下降17.6%。11月份，全国规模以上工业企业利润同比增长4.9%。",
+      "publishedAt": "2026-12-27T09:31:47Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "长三角铁路元旦假期预计发送旅客超1650万人次",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【长三角铁路元旦假期预计发送旅客超1650万人次】元旦假期临近，铁路出行持续升温。据国铁上海局消息，长三角铁路2027年元旦假期运输期限自2026年12月31日起至2027年1月4日止，共5天。这期间长三角铁路预计发送旅客超1650万人次，日均发送旅客超330万人次。",
+      "publishedAt": "2026-12-27T09:31:35Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "今年前10个月全国上线微短剧近55万部 同比增幅约1600%",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【今年前10个月全国上线微短剧近55万部 同比增幅约1600%】国家广播电视总局数据显示，今年前10个月，全国上线微短剧近55万部，是去年全年的近17倍（同比增幅约1600%），其中AI剧超过94%。随着AI加速迭代，微短剧的创作生产模式迎来颠覆性变革。",
+      "publishedAt": "2026-12-27T09:20:33Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "腾讯、月之暗面在Flash模型上开打“月度战”",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【腾讯、月之暗面在Flash模型上开打“月度战”】过去，大模型厂商的竞争重点集中在模型智能上限，争相训练能力更强的旗舰模型，而进入今年下半年，Flash模型逐渐变成厂商密集投入的方向，模型的能力、速度与成本都在较量。",
+      "publishedAt": "2026-12-27T09:11:13Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "古巴国家主席：古巴不会投降 也不会措手不及",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【古巴国家主席：古巴不会投降 也不会措手不及】古巴国家主席迪亚斯-卡内尔12月26日表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。",
+      "publishedAt": "2026-12-27T09:04:40Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "高盛：今年存储芯片价格暴涨300% 明年电脑价格再涨10%",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【高盛：今年存储芯片价格暴涨300% 明年电脑价格再涨10%】美国知名投行高盛最新发布报告说，今年强劲的市场需求推动全球存储芯片价格上涨约300%，到2028年，芯片价格将迎来周期性下跌，对通胀的影响也将减弱。报告指出，涨价潮还持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底，电脑和智能手机价格仍将分别上涨10%和5%。",
+      "publishedAt": "2026-12-27T09:04:23Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "全国大部晴朗干燥持续 气温将陆续回升",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【全国大部晴朗干燥持续 气温将陆续回升】据中国天气网，今明两天（12月27日至28日），全国大部地区晴朗天气居多，多地空气十分干燥，新疆、西藏等地降雪频繁，部分地区需注意防范强降雪。与此同时，气温也将陆续回升，但最低气温回升较慢，多地早晚时段依然寒凉。",
+      "publishedAt": "2026-12-27T08:59:12Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "中证协最新报告！涉及“国家队”持仓",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【中证协最新报告！涉及“国家队”持仓】记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》。文章由中证协首席经济学家（发展战略）专业委员会供稿。文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。",
+      "publishedAt": "2026-12-27T08:50:29Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "中央气象台继续发布大风蓝色预警",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【中央气象台继续发布大风蓝色预警】中央气象台12月27日06时继续发布大风蓝色预警：预计，12月27日08时至28日08时，西藏、青海南部、川西高原北部、内蒙古中西部、辽东半岛、山西北部、河北北部、山东半岛、福建东部、广西南部等地部分地区将有5~6级风、阵风7~8级。黄海北部部分海域、东海南部部分海域、台湾海峡、台湾以东洋面、巴士海峡、南海大部海域将有7~8级、阵风9~10级的大风。",
+      "publishedAt": "2026-12-27T08:42:22Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "大睡可以 装睡不行",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【大睡可以 装睡不行】该睡睡，该干干，睡前想清楚退出哪场比赛，醒来要知道把力气花在哪里。可以预见的是，技术还会狂飙，模型还会进化，普通人能给自己开出的最好处方，无非9个字——睡得着，醒得来，担得起。",
+      "publishedAt": "2026-12-27T08:31:54Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军就打击黎真主党武装参谋长修改声明 未言明其生死",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军就打击黎真主党武装参谋长修改声明 未言明其生死】以色列国防军26日晚修改其稍早前声明称，以军当天打击黎巴嫩的黎巴嫩山省一处地点，目标是黎真主党武装参谋长比拉尔·阿布·伊萨。声明未言明其生死。以军26日早些时候在社交媒体发布声明称，比拉尔·阿布·伊萨已被打死。修改后的声明称，以军当天在情报部门指引下，对比拉尔·阿布·伊萨的“藏身点”实施了打击。比拉尔·阿布·伊萨于约一年前出任黎真主党武装参谋长一职，接替了在2025年11月被以军打死的前任。声明称，比拉尔·阿布·伊萨多年来担任过黎真主党多个高级职务，他“致力于重建”黎真主党军事能力。以军“绝不允许”黎真主党重建其军事能力，并将继续采取行动以“消除威胁”。",
+      "publishedAt": "2026-12-27T08:14:38Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "江苏省低空经济产业联盟在宁成立",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【江苏省低空经济产业联盟在宁成立】江苏省低空经济产业联盟成立大会12月25日在南京举行。与会嘉宾共同为江苏省低空经济产业联盟揭牌。联盟现有成员单位200余家，汇集全省低空经济领域骨干企业、高校院所、科研平台、金融机构等，南京航空航天大学、中国电科十四所、中电莱斯、省航产集团、华设集团等10家单位担任牵头单位。联盟旨在搭建“政、产、学、研、用”协同平台，推动技术联合攻关、供需精准对接、标准共建共享、场景联动开放，为全省低空经济高质量发展提供有力支撑。",
+      "publishedAt": "2026-12-27T08:13:00Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "中央气象台12月27日6时继续发布大风蓝色预警",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【中央气象台12月27日6时继续发布大风蓝色预警】中央气象台12月27日6时继续发布大风蓝色预警：预计12月27日8时至28日8时，西藏、青海南部、川西高原北部、内蒙古中西部、辽东半岛、山西北部、河北北部、山东半岛、福建东部、广西南部等地部分地区将有5~6级风、阵风7~8级。黄海北部部分海域、东海南部部分海域、台湾海峡、台湾以东洋面、巴士海峡、南海大部海域将有7~8级、阵风9~10级的大风。",
+      "publishedAt": "2026-12-27T08:00:43Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "巡天千河魏然：商业航天降本不能等订单",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【巡天千河魏然：商业航天降本不能等订单】“对于卫星制造企业而言，降低卫星制造成本与获取大规模订单之间，存在一个‘先有鸡还是先有蛋’的问题。”上海巡天千河空间技术有限公司创始人、总经理魏然日前表示。“上游供应商希望在获得足够规模的订单后，通过批量化生产降低产品价格，而下游客户则希望在卫星制造成本进一步下降后，再进行大规模采购。”魏然告诉记者，在这种情况下，公司作为制造企业，要勇敢地迈出第一步。",
+      "publishedAt": "2026-12-27T07:51:13Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "SK海力士宣布完成HBM4E的研发并启动量产",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【Sk海力士宣布面向AI的下一代超高性能HBM4E研发完成、开启量产】Sk海力士宣布面向AI的下一代超高性能HBM4E研发完成、开启量产。",
+      "publishedAt": "2026-12-27T07:45:26Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军袭击加沙多地 造成10人死亡",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军袭击加沙多地 造成10人死亡】据巴勒斯坦方面26日消息，以军当天袭击了加沙北部萨夫塔维地区和加沙城西部的沙提难民营、加沙地带中部的努赛赖特难民营以及加沙北部的拜特拉希亚难民营和杰巴利耶难民营，造成多人死伤。当晚，以军无人机袭击加沙城市中心附近一个路口，又造成1人死亡。",
+      "publishedAt": "2026-12-27T07:40:15Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "伊拉克政府宣布在巴格达等地加强安全防范措施 中使馆发布提醒",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【伊拉克政府宣布在巴格达等地加强安全防范措施 中使馆发布提醒】据“中国驻伊拉克大使馆”公众号消息，12月26日，伊拉克内政部等部门宣布在巴格达等地加强安全防范措施。中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及官方安全公告，增强风险防范意识，减少不必要外出，远离军事基地及其他敏感设施，确保人身和财产安全。",
+      "publishedAt": "2026-12-27T07:23:03Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "波兰武装部队称领空遭无人机侵犯",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【波兰武装部队称领空遭无人机侵犯】当地时间12月26日晚间，波兰武装部队作战司令部在社交媒体上通报说，一架俄罗斯无人机于当晚“侵犯”波兰领空。",
+      "publishedAt": "2026-12-27T07:13:02Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军称打死哈马斯“约旦河西岸办公室”负责人",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军称打死哈马斯“约旦河西岸办公室”负责人】以色列国防军与国家安全总局（辛贝特）当地时间12月26日发表联合声明称，以军当天对加沙城地区实施空袭，打死巴勒斯坦伊斯兰抵抗运动（哈马斯）“约旦河西岸办公室”负责人沙基卜·阿维维。",
+      "publishedAt": "2026-12-27T06:47:44Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军称打死黎真主党武装总参谋长",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军称打死黎真主党武装总参谋长】以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
+      "publishedAt": "2026-12-27T06:45:07Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【丹麦国防部：将组建新巡逻部队加强格陵兰岛防务】丹麦国防部12月26日说，丹麦与其自治领地格陵兰岛达成协议，将组建一支新的巡逻部队，以加强格陵兰岛的防务和应急保障能力。",
+      "publishedAt": "2026-12-27T06:29:25Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军称空袭黎巴嫩 目标为真主党“总参谋长”",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军称空袭黎巴嫩 目标为真主党“总参谋长”】以色列国防军当地时间12月26日晚表示，当天以军对黎巴嫩山地区发动空袭，目标是黎真主党“总参谋长”比拉尔·阿布·伊萨。以军判断，阿布伊萨很可能已在袭击中死亡，但仍在等待最终确认。",
+      "publishedAt": "2026-12-27T06:15:58Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "洪都拉斯一家庭聚会发生枪击事件 致6人死亡",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【洪都拉斯一家庭聚会发生枪击事件 致6人死亡】当地时间12月26日，据洪都拉斯警方消息，该国东部奥兰乔省帕图卡市一场家庭聚会期间发生枪击事件，已造成6人死亡、多人受伤。",
+      "publishedAt": "2026-12-27T05:55:15Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难】据厄瓜多尔国家风险管理秘书处25日晚统计，自8月29日该国宣布进入厄尔尼诺现象红色警报状态以来，全国共发生3564起降雨相关灾害事件，遇难人数达101人，累计受影响人数超过37万。",
+      "publishedAt": "2026-12-27T05:35:38Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "美国佛罗里达州一公寓发生凶杀事件致4死3伤",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【美国佛罗里达州一公寓发生凶杀事件致4死3伤】美国佛罗里达州圣彼得斯堡市一公寓内12月26日发生凶杀事件，造成4人死亡和包括嫌疑人在内的3人受伤。",
+      "publishedAt": "2026-12-27T05:20:52Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "AI短剧成本不到传统实拍十分之一 微短剧爆发式增长",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【AI短剧成本不到传统实拍十分之一 微短剧爆发式增长】今年前10个月，全国上线微短剧近55万部，是去年全年的近17倍，其中AI剧超过94%。随着AI加速迭代，微短剧的创作生产模式迎来颠覆性变革。",
+      "publishedAt": "2026-12-27T05:00:01Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【美联邦航空局对飞往迈阿密航班实施管制措施】据美国《新闻周刊》26日报道，美国联邦航空局已要求飞往美国南部佛罗里达州迈阿密地区及周边4座机场的国际航班沿指定航线飞行。",
+      "publishedAt": "2026-12-27T04:40:42Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军称打击黎真主党一名高级指挥官",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军称打击黎真主党一名高级指挥官】当地时间12月26日晚，以色列国防军表示，稍早前对黎巴嫩山地区的一名真主党高级指挥官实施了打击。以军称，此次打击旨在“消除迫在眉睫的威胁”，更多细节将随后公布。",
+      "publishedAt": "2026-12-27T04:20:22Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "哈马斯证实一名领导层成员在以军袭击中死亡",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【哈马斯证实一名领导层成员在以军袭击中死亡】巴勒斯坦伊斯兰抵抗运动（哈马斯）当地时间12月26日晚发表声明，证实该组织在约旦河西岸的领导层成员沙基卜·巴希尔·阿维维在以军对加沙城里马勒社区的空袭中死亡。",
+      "publishedAt": "2026-12-27T04:00:49Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "汤加首相：期待两国在多领域取得务实成果",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【汤加首相：期待两国在多领域取得务实成果】受厄尔尼诺现象影响，南太平洋岛国汤加目前正经历严重旱情。汤加首相法卡法努阿日前在接受总台记者专访时赞赏中方支持汤加应对气候变化，期待中方继续予以支持，同时期待两国在经贸往来、多边合作等领域取得更多务实成果。",
+      "publishedAt": "2026-12-27T03:40:04Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军称在加沙地带打击一名哈马斯高级指挥官",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军称在加沙地带打击一名哈马斯高级指挥官】据巴勒斯坦方面消息，以军于26日晚对加沙城里马勒社区发动袭击，造成巴勒斯坦伊斯兰抵抗运动（哈马斯）高级指挥官沙基卜·阿维维死亡。消息称，阿维维原籍约旦河西岸希伯伦，曾被以色列监禁，后被以方驱逐至加沙。",
+      "publishedAt": "2026-12-27T03:20:32Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "俄称一客车遭袭致3死2伤",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【俄称一客车遭袭致3死2伤】俄罗斯任命的扎波罗热地区行政长官巴利茨基12月26日晚间通报称，“新俄罗斯”公路上一辆客车遭乌军无人机袭击，3人死亡、2人受伤。袭击发生时车内共有37名乘客。",
+      "publishedAt": "2026-12-27T03:00:44Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "全球储能竞速 中国企业优势何在？",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【全球储能竞速 中国企业优势何在？】中新网上海12月26日电(记者缪璐)“储能正在从能源体系的‘配套选项’变为全球主要经济体竞相布局的‘战略必选项’。中国已形成制造与供应链的显著优势，但下一步的关键是要在技术研发、良性竞争和全球合作中把优势转化为长期领先。”近日，在上海举办的“智汇金桥”储能产业对话会上，上海第二工业大学能源与材料学院副院长许剑光接受中新网记者采访时说。",
+      "publishedAt": "2026-12-27T02:40:25Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以色列总理否认计划从叙利亚缓冲区撤军",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以色列总理否认计划从叙利亚缓冲区撤军】以色列总理埃森科特26日在社交媒体发文，否认以方计划从叙利亚境内缓冲区撤军，并指责有人散布虚假消息，动员以色列德鲁兹群体参加当晚的反政府抗议。",
+      "publishedAt": "2026-12-27T02:30:52Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "苹果携手伯克希尔 成为今年AI交易的意外对冲标的",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【苹果携手伯克希尔 成为今年AI交易的意外对冲标的】今年以来，当芯片股频频遭遇重挫时，科技巨头苹果和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲人工智能（AI）交易风险的意外之选。根据公开行情数据测算，截至12月24日，费城半导体指数今年共有60个交易日跌幅达到或超过2%。在这些交易日中，苹果有34天上涨，伯克希尔B类股则有40天上涨，逆势上涨比例分别达到56.7%和66.7%。",
+      "publishedAt": "2026-12-27T02:20:57Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "从货车司机到AI创业者 初中毕业的他为何能逆袭？",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【从货车司机到AI创业者 初中毕业的他为何能逆袭？】初中毕业的货车司机，能不能开发一款软件？没有接受过专业影视训练的普通人，能不能制作一部播放量超过百亿次的短剧？产业一线的普通员工，能不能成为推动企业技术创新的人？",
+      "publishedAt": "2026-12-27T02:00:05Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "没有台词功夫托底 演员难逃被AI取代",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【没有台词功夫托底 演员难逃被AI取代】近日，演员李乃文在一场演讲中表示：“很多演员，我也不能说名字，我也不敢说名字，不对词、不走戏，直接来，然后那个词背得很生硬，他也不理解那个词。”在相关词条登上热搜后，李乃文工作室的微博账号再次发声：“AI浪潮之下，大家可能有喜有忧，更多的是努力向前的冲劲”，“真听、真看、真感受，把情感和表达做扎实，热忱和真挚别丢”。",
+      "publishedAt": "2026-12-27T01:40:00Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "“AI美元”强势崛起 欧元明年会再度跌至平价吗？",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【“AI美元”强势崛起 欧元明年会再度跌至平价吗？】尽管欧洲央行今年的加息次数超过美联储，欧元兑美元仍累计下跌近9%，可能创下2015年以来的最大年度跌幅。美国人工智能（AI）投资热潮及其吸引的大量海外资金，正成为支撑美元走强的重要力量。德意志银行将这一现象称为“AI美元”（AI Dollar）。欧元兑美元明年会否再度跌至平价？据媒体梳理，此次涉及的机构均未将平价列为2027年的基准情景，但对欧元走势分歧明显，其中五家机构给出的年末汇率预测介于1.05至1.16之间。",
+      "publishedAt": "2026-12-27T01:20:35Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
+    },
+    {
+      "title": "以军在加沙多地发动军事行动打死8人",
+      "link": "https://kuaixun.eastmoney.com/",
+      "summary": "【以军在加沙多地发动军事行动打死8人】据巴勒斯坦方面26日消息，以色列在加沙多地发动军事行动，共打死8人，其中包括1名儿童。",
+      "publishedAt": "2026-12-27T00:59:47Z",
+      "source": "东方财富7x24",
+      "marketHint": "中国快讯"
     },
     {
       "title": "老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
@@ -1439,18 +1447,18 @@
       "marketHint": "中国快讯"
     },
     {
-      "title": "“中国龙”报告：6G、量子、商业航天与储能 争夺规则定义权",
+      "title": "年薪近460万元！AI安全机构开启抢人大战",
       "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【“中国龙”报告：6G、量子、商业航天与储能 争夺规则定义权】全球产业竞争已不止于产品能否打开市场，规则制定主导权正成为新的争夺焦点。21世纪经济研究院与中国银河证券研究院联合推出的《韧性与跃迁·新兴支柱产业“关键一跃”——“中国龙”企业研究报告（2026）》，用八个专题拆解新兴支柱产业与未来产业的全球竞逐格局，也标出中国的位置。",
-      "publishedAt": "2026-12-26T23:45:34Z",
+      "summary": "【年薪近460万元！AI安全机构开启抢人大战】AI行业的抢人大战，正蔓延至AI安全领域。随着大模型迭代速度越来越快，AI安全研究人员的工作量也与日俱增。尽管今年下半年求职者数量激增，多家AI安全研究机构仍面临人手短缺的困境，有机构甚至将年薪开到了近69万美元（约合人民币460万元），依然招不到足够多的顶尖人才。",
+      "publishedAt": "2026-12-27T00:00:08Z",
       "source": "东方财富7x24",
       "marketHint": "中国快讯"
     },
     {
-      "title": "年薪近460万元！AI安全机构开启抢人大战",
+      "title": "“中国龙”报告：6G、量子、商业航天与储能 争夺规则定义权",
       "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【年薪近460万元！AI安全机构开启抢人大战】AI行业的抢人大战，正蔓延至AI安全领域。随着大模型迭代速度越来越快，AI安全研究人员的工作量也与日俱增。尽管今年下半年求职者数量激增，多家AI安全研究机构仍面临人手短缺的困境，有机构甚至将年薪开到了近69万美元（约合人民币460万元），依然招不到足够多的顶尖人才。",
-      "publishedAt": "2026-12-26T23:30:08Z",
+      "summary": "【“中国龙”报告：6G、量子、商业航天与储能 争夺规则定义权】全球产业竞争已不止于产品能否打开市场，规则制定主导权正成为新的争夺焦点。21世纪经济研究院与中国银河证券研究院联合推出的《韧性与跃迁·新兴支柱产业“关键一跃”——“中国龙”企业研究报告（2026）》，用八个专题拆解新兴支柱产业与未来产业的全球竞逐格局，也标出中国的位置。",
+      "publishedAt": "2026-12-26T23:45:34Z",
       "source": "东方财富7x24",
       "marketHint": "中国快讯"
     },
@@ -1551,7 +1559,7 @@
       "marketHint": "中国快讯"
     },
     {
-      "title": "航行警告：渤海军事活动",
+      "title": "航行警告：渤海部分海域开展军事活动 禁止驶入",
       "link": "https://kuaixun.eastmoney.com/",
       "summary": "【航行警告：渤海军事活动】据中国海事局网站消息，秦皇岛海事局发布航行警告，12月27日0时30日0时，渤海部分海域开展军事活动，禁止驶入。",
       "publishedAt": "2026-12-26T21:34:09Z",
@@ -1819,398 +1827,6 @@
       "link": "https://kuaixun.eastmoney.com/",
       "summary": "【日本同意多承担超50%驻日美军经费】据日本方面消息，日本外务大臣茂木敏充12月25日表示，已与美国政府就2027财年起驻日美军驻留经费分摊事宜达成一致，日本方面负担的费用从2026财年的1.055万亿日元提高至1.66万亿日元，约合人民币685亿元，作为向美国政府持续施压的妥协。报道称，日本还将承担驻日美军新司令部大楼的部分建设费用。",
       "publishedAt": "2026-12-26T17:47:46Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "巴西研究人员发现曾被认为灭绝的珍稀树种",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【巴西研究人员发现曾被认为灭绝的珍稀树种】巴西研究人员近日在该国里约热内卢州大西洋沿岸雨林中发现一种曾被认为已经灭绝的珍稀树种。据巴西方面25日消息，这种树木（外文名：Myrcia neocambessedeana）属桃金娘科。科学界对它的首次记录是在19世纪，1998年接受评估后被世界自然保护联盟列为灭绝物种，巴西国家植物保护中心则将该树种评定为“极危”。",
-      "publishedAt": "2026-12-26T17:47:46Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "阿根廷超万人因河水水位暴涨被迫撤离",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【阿根廷超万人因河水水位暴涨被迫撤离】受超级厄尔尼诺事件影响，阿根廷东北部地区多条河流近期水位暴涨。25日，巴拉那河在阿根廷境内部分河段水位打破历史纪录。阿根廷东北部多省超万人被迫撤离家园。",
-      "publishedAt": "2026-12-26T17:46:17Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "海外台胞参访吉林 感慨大陆汽车产业蝶变",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【海外台胞参访吉林 感慨大陆汽车产业蝶变】“大陆的新能源汽车产业已经走在世界前沿。”长期在越南生活的台胞陈俊良26日在吉林长春参观后说。由全国台联主办、吉林省台联承办的海外台胞冬季参访团当天在长春开启行程。世界台湾商会联合总会资深顾问陈俊良作为参访团团长，将在接下来一周内，带领来自越南、柬埔寨、泰国等国家的近30位海外台胞，走进长春、长白山等地，体验冰雪文化、了解汽车产业、感受城市历史。",
-      "publishedAt": "2026-12-26T17:36:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【首轮节日停火结束后俄恢复对乌打击 乌称多地遭袭】俄罗斯国防部26日通报说，首轮节日停火结束后，俄军继续使用陆基高精度武器对乌方实施打击。乌克兰空军同日发文称，乌境内10处地点遭空袭。",
-      "publishedAt": "2026-12-26T17:22:01Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "胡海泉回应股票亏损1个亿：有谣传说我炒股亏钱了 尹正还特意刷礼物来安慰",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【胡海泉回应股票亏损1个亿：有谣传说我炒股亏钱了 尹正还特意刷礼物来安慰】12月26日，“胡海泉回应股票亏损”上热搜。在综艺节目《声生不息》中，胡海泉、王铮亮、王栎鑫聊起了兄弟情谊，胡海泉说，之前在直播时发现尹正给自己刷礼物，原来是有谣传他炒股亏钱，尹正特意来安慰他。",
-      "publishedAt": "2026-12-26T17:16:04Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "多家中国企业反制Anthropic：声湃、蚂蚁inclusionAI、原点星辉接连出手",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【多家中国企业反制Anthropic：声湃、蚂蚁inclusionAI、原点星辉接连出手】近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。",
-      "publishedAt": "2026-12-26T17:12:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "四川泸州市泸县发生4.5级地震 震源深度10千米",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【四川泸州市泸县发生4.5级地震 震源深度10千米】中国地震台网正式测定：12月26日16时58分在四川泸州市泸县（北纬29.08度，东经105.44度）发生4.5级地震，震源深度10千米。",
-      "publishedAt": "2026-12-26T17:10:34Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "自重50吨以内最高载荷100吨 中国自研抱罐车将进入土耳其市场",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【自重50吨以内最高载荷100吨 中国自研抱罐车将进入土耳其市场】将要进入土耳其市场的100吨铰接抱罐车等5款冶金矿山新装备26日在沪亮相，这些新装备集“智能化、绿色化、融合化、高端化”于一体。",
-      "publishedAt": "2026-12-26T17:09:07Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "屠光绍：当前居民财富结构呈现由不动产向金融市场转移的长期趋势",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【屠光绍：当前居民财富结构呈现由不动产向金融市场转移的长期趋势】“财富管理是金融体系转轨的重要内容”，屠光绍说，财富管理的功能定位是直接服务于提高人民群众生活水平、扩大内需、促进消费的战略大局。当前居民财富结构正发生深刻调整，呈现由不动产逐步向金融市场转移的长期趋势，财富管理体系可以更好的匹配居民多元化资产配置需求。他建议将财富管理纳入经济发展战略，密切监测居民家庭资产负债表变化。",
-      "publishedAt": "2026-12-26T17:03:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "四川泸州市泸县附近发生4.6级左右地震",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【四川泸州市泸县附近发生4.6级左右地震】中国地震台网自动测定：12月26日16时58分在四川泸州市泸县附近（北纬29.08度，东经105.45度）发生4.6级左右地震，最终结果以正式速报为准。",
-      "publishedAt": "2026-12-26T17:02:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "以色列防长要求调查内塔尼亚胡",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【以色列防长要求调查内塔尼亚胡】据以色列媒体12月25日报道，以色列国防部长利伯曼当天呼吁调查前总理内塔尼亚胡在下台前一天下令以色列国防军打击伊朗一事。利伯曼称，内塔尼亚胡在新旧政府权力交接前夕，未经法律规定的批准程序，指示以军准备采取军事行动，企图造成以色列“不得不发动战争”的既成事实，此举“超越了他的权限”并违反以色列基本法相关规定。",
-      "publishedAt": "2026-12-26T16:56:52Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "总投资约5亿元 两个重点项目在厦门成功拿地",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【总投资约5亿元 两个重点项目在厦门成功拿地】据海西晨报消息，近日，海泛智能制造有限公司、镝尔智创（厦门）科技有限公司入驻厦门海洋高新技术产业园区，两家公司分别竞得临空经济片区海洋高新区2026XG03-G、2026XG06-G地块，合计用地56.1亩，总投资约5亿元。项目投用后，将进一步完善临空经济片区船用零部件及装备产业链，助力厦门加快打造海洋高端装备产业集群。",
-      "publishedAt": "2026-12-26T16:56:05Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【上海发布中心城区低温蓝色预警：最低气温将降至零下2℃左右】上海市气象台2026年12月26日16时50分发布中心城区低温蓝色预警信号：预计明天早晨中心城区大部最低气温将降至零下2℃左右，请敏感人群做好防寒保暖措施。",
-      "publishedAt": "2026-12-26T16:53:57Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "湖南永兴“天下银楼”被拍卖，降价约524万元成交",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【湖南永兴“天下银楼”被拍卖，降价约524万元成交】阿里资产官网显示，12月25日，位于湖南郴州市永兴县的地标建筑“天下银楼”（中国白银文化馆）及景区相关资产，被竞买人以起拍价2095.21万元拍下，较上次下调约524万元。",
-      "publishedAt": "2026-12-26T16:52:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "伊朗称一艘油轮在霍尔木兹海峡以东海域起火",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【伊朗称一艘油轮在霍尔木兹海峡以东海域起火】伊朗军队海军当地时间26日表示，当天清晨，一艘油轮在霍尔木兹海峡以东海域触雷起火。该油轮此前曾无视警告及既定规则，擅自进入了霍尔木兹海峡以东的限制区域。伊朗军队海军强调，油轮船东必须遵守霍尔木兹海峡的通行规则及相关规程，任何试图破坏该航道安全的行为，都将导致无法挽回的后果。",
-      "publishedAt": "2026-12-26T16:45:34Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "广东明确：支持有条件的地方推广中小学春秋假",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【广东明确：支持有条件的地方推广中小学春秋假】在广东省人民政府新闻办公室举行的新闻发布会上，广东省委教育工委书记，省教育厅党组书记、厅长林如鹏介绍，“十五五”期间，广东支持有条件的地方推广中小学春秋假。梳理全省情况可以看到，目前广东已经有多地明确中小学春秋假安排，主要有佛山、清远、云浮等地市、珠海、湛江、东莞等地也在推进或鼓励试点。",
-      "publishedAt": "2026-12-26T16:41:09Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "广西横钦高速通车 打造零碳货运廊道",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【广西横钦高速通车 打造零碳货运廊道】12月26日，由中国能建葛洲坝集团投资建设的鹿寨至钦州港公路(横县至钦州港段)(简称“横钦高速”)正式通车。这条连接广西茉莉花产区和钦州港的向海通道，打造规模化、全链条零碳货运廊道，与平陆运河在钦州港水陆呼应，构建起公路、水运联动的综合联运体系。",
-      "publishedAt": "2026-12-26T16:39:16Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "“这是假消息” 印尼否认计划从土耳其购买S-400防空系统",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【“这是假消息” 印尼否认计划从土耳其购买S-400防空系统】路透社26日报道，印尼国防部在一份发给路透社的声明中表示：“关于有关土耳其向印尼转让S-400防空系统的报道，我们可以确认该信息不属实。”“迄今为止，印尼政府尚未与土耳其达成任何购买S-400导弹系统的协议或决定，也没有任何交付发生。”印尼国防部表示。",
-      "publishedAt": "2026-12-26T16:38:58Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "受厄尔尼诺影响 部分非洲国家出现恶劣天气",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【受厄尔尼诺影响 部分非洲国家出现恶劣天气】部分非洲国家受到超强厄尔尼诺影响。刚果（金）首都金沙萨近日因强降雨引发洪灾，已造成115人死亡。该国气象部门表示，金沙萨及南部地区降雨量呈现高于正常水平的趋势，这种情况可能持续至2027年3月。莫桑比克部分地区近日则出现严重干旱，当地农民生计受影响。",
-      "publishedAt": "2026-12-26T16:29:19Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "我国锂电池储能柜首次实现铁路运输",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【我国锂电池储能柜首次实现铁路运输】今天（26日）上午，一列搭载两台锂电池储能柜的列车从重庆长寿区渝巴铁路专用线驶往厦门，再换装海轮发往中东地区，这是锂电池储能柜首次在我国实现铁路运输。",
-      "publishedAt": "2026-12-26T16:25:04Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "苏丹东南部遭无人机袭击 已致多人死伤",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【苏丹东南部遭无人机袭击 已致多人死伤】当地时间12月26日，苏丹民间机构“苏丹人权观察组织”发表声明称，苏丹东南部青尼罗州一个流离失所者营地25日遭无人机袭击，已造成7名平民死亡，另有50多人受伤。",
-      "publishedAt": "2026-12-26T16:19:19Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "比亚迪第3000座闪充高速站正式落成",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【比亚迪第3000座闪充高速站正式落成】12月26日，比亚迪第3000座闪充高速站于吉林省松原市查干湖服务区正式落成。从第1座闪充高速站到第3000座闪充高速站，比亚迪仅用9个月，超额完成年度建设目标。",
-      "publishedAt": "2026-12-26T16:12:33Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "美军军舰被拍摄到出现在古巴近海",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【美军军舰被拍摄到出现在古巴近海】在美方威胁对古巴采取军事行动之际，多家外媒25日报道称，有目击者24日拍摄到一艘美军军舰出现在古巴近海海域。",
-      "publishedAt": "2026-12-26T16:09:49Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "年产6万片晶圆 星钥光子8英寸硅光量产线通线",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【年产6万片晶圆 星钥光子8英寸硅光量产线通线】今天（12月26日），太湖光谷集成光路重大平台——星钥光子8英寸硅光量产线在江苏苏州通线，填补了国内高端硅光集成制造量产缺口，有望突破传统电互连的带宽瓶颈，支撑更大规模、更低功耗的算力调度，为光子产业实现自主可控提供关键支撑。一期规划年产能6万片晶圆。",
-      "publishedAt": "2026-12-26T16:07:21Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "中央财政林草转移支付资金执行进度缓慢，云南玉溪等被约谈",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【中央财政林草转移支付资金执行进度缓慢，云南玉溪等被约谈】据云南省林业和草原局消息，日前，云南省林业和草原局、云南省财政厅联合对中央财政林草转移支付资金执行进度缓慢的玉溪市、大理白族自治州、普洱市人民政府有关负责同志，以及州（市）林草局、财政局主要负责同志进行约谈。约谈通报各州（市）中央财政林草转移支付资金执行进度，针对执行进度严重滞后的3个州（市），深入分析问题原因，提出明确整改要求，被约谈州（市）就下一步工作进行表态发言。",
-      "publishedAt": "2026-12-26T16:03:54Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "台湾岛以东海域交通执法和救助演练结束",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【台湾岛以东海域交通执法和救助演练结束】记者从海事巡逻船“海巡06”轮上了解到，交通运输部台湾岛以东海域海上交通专项执法和海上人命安全救助演练圆满结束。本次行动为期4天，重点维护了通航秩序和船舶航行安全，进一步检验了海上应急救援能力。",
-      "publishedAt": "2026-12-26T16:02:09Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "日本修订车辆安全标准：部分无人车可取消方向盘、踏板",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【日本修订车辆安全标准：部分无人车可取消方向盘、踏板】日本国土交通省于 12 月 25 日宣布修订《道路运送车辆安全标准》，符合条件的无人驾驶车辆可不再配备方向盘、踏板和后视镜等装置，相关规定自 12 月 27 日起适用。这为特斯拉 Cybercab 一类车型进入日本市场扫除了硬件方面的一项重要法规障碍。",
-      "publishedAt": "2026-12-26T15:58:38Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "AI与汽车“双轮”驱动 国产芯片驶入发展新蓝海",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【AI与汽车“双轮”驱动 国产芯片驶入发展新蓝海】从智算集群里的大模型推理，到机器人终端的端侧推理，再到智能座舱与辅助驾驶，2026年，国产AI芯片和汽车电子产品在众多场景加速落地应用，成为驱动行业发展的“双引擎”。业内人士认为，AI与汽车“双轮”驱动，国产芯片正从场景验证走向规模化落地，打开新的增长空间。",
-      "publishedAt": "2026-12-26T15:56:31Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "中国科学院院士刘建亚：说AI带来“数学的第五次危机” 有点夸张",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【中国科学院院士刘建亚：说AI带来“数学的第五次危机” 有点夸张】有人称AI带来了“数学的第五次危机”，数学家的主体性受到威胁。在刘建亚看来，说“危机”可能有点夸张，但AI的确带来了前所未有的冲击。过去数学史上的几次危机，涉及的都是数学自身的一些基本问题。数学家通过反思重新建立了更加严密的理论基础。",
-      "publishedAt": "2026-12-26T15:51:31Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "胡塞武装称也门多地遭空袭 致多人死伤",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【胡塞武装称也门多地遭空袭 致多人死伤】据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空袭，造成1人死亡、9人受伤。此外，也门塔伊兹省萨拉地区一处居民区以及萨布尔山上的扎耶德公园遭到空袭，造成1人死亡、5人受伤。近期，沙特与胡塞武装互袭力度增强。与此同时，胡塞武装与也门政府军在多条战线的交火也日趋激烈。",
-      "publishedAt": "2026-12-26T15:47:06Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "我国日均词元调用量超1200万亿",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【我国日均词元调用量超1200万亿】据国家数据局消息，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。",
-      "publishedAt": "2026-12-26T15:38:19Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "127家机构，“盯上”1家公司",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【127家机构，“盯上”1家公司】本周（12月21日至12月26日），中际旭创获127家机构调研，接受机构调研家数最多。机构调研行业方面，本周，申万二级行业中，按机构被调研总次数从高到低排序，硬件设备、机械、电气设备等行业受关注度较高。此外，近5天，机构调研家数较多且评级机构家数大于10家的公司包括中际旭创、学大教育等。",
-      "publishedAt": "2026-12-26T15:37:07Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "地方国资加速布局商业航天 火圣宇航A轮现宁波国资身影",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【地方国资加速布局商业航天 火圣宇航A轮现宁波国资身影】记者获悉，火圣宇航（北京）科技有限公司近日完成近亿元A轮融资，资方名单中出现宁波地方国资背景主体。此外，近段时间，宁波30亿元商业航天基金落地，合肥注册资本15亿元的“太空云”公司投入运营，湖北、海南等地相继跟进，地方对商业航天的支持正从出台规划、开放场景，转向设立基金、直接出资。",
-      "publishedAt": "2026-12-26T15:28:22Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "智元在横琴长隆飞船乐园部署机器人超600台 新增百台机器人巡游项目",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【智元在横琴长隆飞船乐园部署机器人超600台 新增百台机器人巡游项目】12月26日，界面新闻获悉，智元与长隆集团在横琴长隆飞船乐园推出机器人巡游项目，101台机器人通过智元自研群控平台实现编队行走、协同避让及同步起舞。据智元披露，目前园区已部署超600台机器人，分布在100多个体验点。9月24日开园至11月30日，园区机器人累计与游客有效互动超300万次，累计在线时长超过11.8万小时。",
-      "publishedAt": "2026-12-26T15:27:41Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "日本政务平台再遭入侵 约30万人信息或外泄",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【日本政务平台再遭入侵 约30万人信息或外泄】日本数字厅25日说，日本政务平台“我的号码”电子申请系统Mynaportal近期遭非法访问，约30万人的个人信息可能泄露。",
-      "publishedAt": "2026-12-26T15:20:55Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "到2030年全国居民健康素养水平力争提升到40%",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【到2030年全国居民健康素养水平力争提升到40%】国家卫生健康委、国家中医药局、国家疾控局日前联合印发《卫生健康宣传教育“十五五”规划》，到2030年，全国居民健康素养水平力争提升到40%。",
-      "publishedAt": "2026-12-26T15:19:14Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "济滨高铁开通运营 山东高铁运营里程超3500公里",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【济滨高铁开通运营 山东高铁运营里程超3500公里】据山东省交通运输厅消息，12月26日上午，济滨高铁正式开通运营，山东省高铁运营里程突破3500公里。济滨高铁是连接济南与滨州的高铁通道，正线全长145.3公里，途经济南、滨州2市7个县区，设济南东、遥墙机场、济阳、商河、惠民、滨州6座车站。济滨高铁的开通运营，结束了滨州市主城区不通高铁的历史。",
-      "publishedAt": "2026-12-26T15:08:57Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "恩捷股份：未来最大增长空间或是储能 公司扩产非常谨慎",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【恩捷股份：未来最大增长空间或是储能 公司扩产非常谨慎】“今年前三季度公司销售同比增长40%以上，预计明年订单仍将保持较高增长。”近日，锂电池行业龙头恩捷股份董事长兼创始人李晓明在接受媒体采访时表示，未来最大增长空间或是储能。",
-      "publishedAt": "2026-12-26T15:05:28Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "英伟达开源新AI智能体 可将代码转化为可编辑的3D场景",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【英伟达开源新AI智能体 可将代码转化为可编辑的3D场景】英伟达研究员Yukang Chen发文宣布，推出名为nano-code2video的开源AI智能体，该智能体能够直接根据代码生成可编辑的3D场景。在一段拉力赛演示中，AI 智能体在Blender软件中构建了一辆赛车（细化至底盘结构），模拟了轮胎物理特性，甚至还呈现了挡风玻璃上的泥水被雨刮器清除的过程。Yukang Chen团队将这套智能体框架与公开可用的GPT-6.3 Astra模型进行了结合。",
-      "publishedAt": "2026-12-26T15:03:35Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "合武高铁安徽段首个标段实现贯通",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【合武高铁安徽段首个标段实现贯通】据安徽商报消息，12月26日，记者从中铁大桥局获悉，由该局承建的合武高铁安徽段站前二标圆满完成全部715榀箱梁架设任务，成为合武高铁安徽段首个实现全标段贯通的标段。",
-      "publishedAt": "2026-12-26T14:57:31Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "徐家汇跌破零下！上海今最高仅3℃ 明晨迎本轮降温“最低谷”",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【徐家汇跌破零下！上海今最高仅3℃ 明晨迎本轮降温“最低谷”】寒潮的凛冽今天（12月26日）一早实打实落显现。市区徐家汇站今年下半年首次跌破冰点，最低气温探至-0.4℃，各郊区则普遍在-3℃～0℃徘徊。白天虽转晴到多云，冬日阳光却难敌冷空气压制，全天最高仅3℃，东部沿海一带还可能飘起短时零星小雪。",
-      "publishedAt": "2026-12-26T14:54:45Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "西日本铁路计划涨价 年收入增加722亿日元",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【西日本铁路计划涨价 年收入增加722亿日元】西日本铁路公司（JR西日本）23日宣布，已向国土交通相申请上调铁路票价，计划于2028年3月实施。普通车票等票价平均上调10.4%。除消费税上调时外，这是该公司自1987年以来首次全面上调票价。公司预计涨价后全年将增加722亿日元（约合人民币30亿元）收入，将确保设备更新和留住人才所需的资金。",
-      "publishedAt": "2026-12-26T14:45:00Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "马斯克谈中国室友：31年前一起奔赴斯坦福 20年后联手造车",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【马斯克谈中国室友：31年前一起奔赴斯坦福 20年后联手造车】北京时间12月26日，埃隆·马斯克在X上回忆，1995年，他和宾夕法尼亚大学的中国室友任宇翔一起开车去斯坦福。两人选了同一所研究生院，到加州后却走上了不同的路。“他继续读书，我则退学创办了一家互联网公司。”",
-      "publishedAt": "2026-12-26T14:42:34Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "大唐发电：潮州三期项目全容量投产",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【大唐发电：潮州三期项目全容量投产】据大唐发电消息，12月25日，潮州发电公司三期2×100万千瓦扩建工程项目6号机组顺利通过168小时满负荷试运行，正式移交生产并投入商业运营。继11月28日5号机组投运后，该项目实现“年内双投”，标志着三期项目全容量投产。至此，该公司在役总装机容量达到526万千瓦，成为中国大唐在南方区域装机规模最大的火力发电企业。",
-      "publishedAt": "2026-12-26T14:37:42Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "2026贺岁档总票房破16亿",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【2026贺岁档总票房破16亿】据灯塔专业版，截至12月26日，2026年贺岁档（11月27日—12月31日）档期总票房（含预售）突破16亿，《复仇者联盟5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。",
-      "publishedAt": "2026-12-26T14:36:45Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【北特科技股价多次涨停背后：汽车零部件厂商27.5亿元押注人形机器人】记者注意到，过去两年，北特科技在江苏省昆山市和泰国布局两大丝杠生产基地，总投资约27.5亿元，是2014年上市以来累计净利润的4.4倍。这也折射出北特科技转型人形机器人、发掘“第二增长曲线”的决心。对于近期股价上涨以及丝杠业务进展等问题，北特科技证券部相关人士日前在接受记者采访时表示，具体情况以公告信息为准。",
-      "publishedAt": "2026-12-26T14:36:01Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "连跌32周！韩国汽油价格持续走低 国际油价回升或终结跌势",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【连跌32周！韩国汽油价格持续走低 国际油价回升或终结跌势】韩国石油公社旗下油价信息系统Opinet发布数据显示，12月第四周（12月20日至24日）韩国全国加油站汽油平均价格为每升1810.8韩元，较前一周下跌22.7韩元，已连续第32周下跌。",
-      "publishedAt": "2026-12-26T14:29:46Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应】俞敏洪在哈尔滨冰雪大世界喊话小米雷军：“给你免费做广告，你得请我吃饭。” 相关话题很快引发关注。随后雷军在微博回应：“谢谢老俞帮小米澎程宣传，回京后请你喝酒！”",
-      "publishedAt": "2026-12-26T14:25:35Z",
-      "source": "东方财富7x24",
-      "marketHint": "中国快讯"
-    },
-    {
-      "title": "A股2026年大盘点：涨超900% “最牛股”是它！这些正走出新一轮翻倍行情！",
-      "link": "https://kuaixun.eastmoney.com/",
-      "summary": "【A股2026年大盘点：涨超900% “最牛股”是它！这些正走出新一轮翻倍行情！】仅剩几个交易日，2026年的A股将要画上句号。从时间轴来看，今年的市场以年中为切线，可分为上半年主升牛市，下半年下跌市，不少曾经的数倍牛股也由此“从牛转弱”，如中船特气，曾经9倍，如今股价下跌七成。但也有不少个股穿越波动，如比音勒芬、吉林高速等，均走出了稳稳的翻倍行情。",
-      "publishedAt": "2026-12-26T14:23:15Z",
       "source": "东方财富7x24",
       "marketHint": "中国快讯"
     }
