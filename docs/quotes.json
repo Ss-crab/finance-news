@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetchedAt": "2027-01-01T03:53:36.355761Z",
+    "fetchedAt": "2027-01-01T18:57:25.096962Z",
     "sources": [
       "新浪财经（指数/贵金属实时与日K）",
       "东方财富（债券收益率）"
@@ -707,12 +707,11 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 360.56,
+      "price": null,
       "change": null,
-      "changePct": 2.46,
+      "changePct": null,
       "history": [],
-      "ok": true,
-      "secid": "100.CRB"
+      "ok": false
     },
     {
       "key": "dxy",
@@ -720,12 +719,11 @@
       "unit": "",
       "kind": "em_index",
       "decimals": 2,
-      "price": 107.47,
+      "price": null,
       "change": null,
-      "changePct": 0.0,
+      "changePct": null,
       "history": [],
-      "ok": true,
-      "secid": "100.UDI"
+      "ok": false
     },
     {
       "key": "shcomposite",
